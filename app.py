@@ -179,9 +179,9 @@ with st.sidebar:
     st.markdown("## 💘 Man MilaaP")
     st.caption("Personality-based matchmaking · cosine similarity")
     st.divider()
-    tab = st.radio("Navigate", ["🔍 Find by ID","✏️ New Profile","➕ Add Profile","📊 EDA Dashboard"], label_visibility="collapsed")
+    tab = st.radio("Navigate", ["🔍 Find by Name","✏️ New Profile","➕ Add Profile","📊 EDA Dashboard"], label_visibility="collapsed")
     st.divider()
-    if tab in ["🔍 Find by ID","✏️ New Profile"]:
+    if tab in ["🔍 Find by Name","✏️ New Profile"]:
         st.markdown("**Match settings**")
         top_n   = st.slider("Number of matches", 1, 20, 5)
         min_sc  = st.slider("Min similarity %", 0, 80, 0, step=5)
@@ -191,27 +191,42 @@ with st.sidebar:
         f_state = st.multiselect("State", sorted(df_s['state'].unique()), placeholder="Any")
         f_rel   = st.multiselect("Religion", sorted(df_s['religion'].unique()), placeholder="Any")
         f_prof  = st.multiselect("Profession", sorted(df_s['profession'].unique()), placeholder="Any")
+        f_caste = st.multiselect(
+            "Caste / Community",
+            sorted(df_s['caste_community'].dropna().astype(str).unique()),
+            placeholder="Any"
+        )
         active_f = {}
         if f_state: active_f["state"] = f_state
         if f_rel:   active_f["religion"] = f_rel
         if f_prof:  active_f["profession"] = f_prof
+        if f_caste: active_f["caste_community"] = f_caste
         st.divider()
     df_s2 = load_dataset(DATA_PATH)
     g2 = df_s2['gender'].value_counts()
     st.markdown(f"**Dataset:** {len(df_s2)} profiles")
     st.caption(f"👨 {g2.get('Male',0)} Male · 👩 {g2.get('Female',0)} Female")
 
-# ══ TAB 1: Find by ID ══
-if tab == "🔍 Find by ID":
+# ══ TAB 1: Find by Name ══
+if tab == "🔍 Find by Name":
     st.markdown("<h1>💘 Man MilaaP</h1>", unsafe_allow_html=True)
     df_now = load_dataset(DATA_PATH)
     c1,c2 = st.columns([2,1])
-    with c1: uid = st.number_input(f"User ID (1–{int(df_now['id'].max())})", min_value=1, max_value=int(df_now['id'].max()), value=5)
+    with c1:
+        profile_options = {
+            f"{row['name']} (ID: {row['id']})": row['id']
+            for _, row in df_now.sort_values(["name", "id"]).iterrows()
+        }
+        selected_profile = st.selectbox(
+            "Select Profile",
+            list(profile_options.keys())
+        )
     with c2:
         st.markdown("<br>", unsafe_allow_html=True)
         find_btn = st.button("🔍 Find Matches", type="primary", use_container_width=True)
     if find_btn:
         with st.spinner("Calculating…"):
+            uid = profile_options[selected_profile]
             target  = recommender.get_profile(uid)
             matches = recommender.recommend(uid, top_n, opp, min_sc/100, active_f or None)
         st.markdown('<div class="section-title">Target Profile</div>', unsafe_allow_html=True)
@@ -245,7 +260,7 @@ elif tab == "✏️ New Profile":
             txting=st.selectbox("Texting speed",sorted(df_now['texting_speed'].unique()))
         with c2:
             religion=st.selectbox("Religion",sorted(df_now['religion'].unique()))
-            caste=st.text_input("Caste/Community")
+            caste=st.text_input("Caste/Community").strip().title()
             edu=st.selectbox("Education",sorted(df_now['education_stream'].unique()))
             profession=st.selectbox("Profession",sorted(df_now['profession'].unique()))
             income=st.number_input("Annual income (₹)",100000,10000000,800000,step=50000)
@@ -300,7 +315,7 @@ elif tab == "➕ Add Profile":
             txting=st.selectbox("Texting speed",sorted(df_now['texting_speed'].unique()))
         with c2:
             religion=st.selectbox("Religion",sorted(df_now['religion'].unique()))
-            caste=st.text_input("Caste/Community")
+            caste=st.text_input("Caste/Community").strip().title()
             edu=st.selectbox("Education",sorted(df_now['education_stream'].unique()))
             profession=st.selectbox("Profession",sorted(df_now['profession'].unique()))
             income=st.number_input("Annual income (₹)",100000,10000000,800000,step=50000)
@@ -332,7 +347,7 @@ elif tab == "➕ Add Profile":
                 new_count = recommender.retrain(DATA_PATH)
                 st.cache_resource.clear()
             st.markdown(f'<div class="success-banner">✅ <strong>{name}</strong> saved as User ID <strong>#{new_id}</strong>! Dataset now has <strong>{new_count} profiles</strong>. Model retrained.</div>', unsafe_allow_html=True)
-            st.info(f"Go to '🔍 Find by ID' and enter **{new_id}** to find matches for this profile.")
+            st.info(f"Go to '🔍 Find by Name' and select **{name}** to find matches for this profile.")
 
 # ══ TAB 4: EDA ══
 else:

@@ -1,4 +1,3 @@
-# models/recommender.py
 
 import pandas as pd
 from models.preprocessor import VibePreprocessor
@@ -15,6 +14,16 @@ class VibeRecommender:
 
     def fit(self, df: pd.DataFrame) -> None:
         self.raw_df = df.reset_index(drop=True)
+
+        if "caste_community" in self.raw_df.columns:
+            self.raw_df["caste_community"] = (
+                self.raw_df["caste_community"]
+                .fillna("")
+                .astype(str)
+                .str.strip()
+                .str.title()
+            )
+
         self.feature_df = self.preprocessor.fit_transform(self.raw_df)
         self.engine.fit(self.feature_df, self.raw_df["id"])
 
@@ -23,8 +32,33 @@ class VibeRecommender:
         self.fit(df)
         return len(df)
 
-    def recommend(self, user_id, top_n=5, opposite_gender=True, min_score=0.0,
-                  filters: dict = None) -> pd.DataFrame:
+    def _apply_filters(self, candidates, filters):
+        if filters:
+            for col, val in filters.items():
+                if not val or col not in candidates.columns:
+                    continue
+
+                if col == "caste_community":
+                    candidates[col] = candidates[col].fillna("").astype(str)
+
+                    if isinstance(val, list):
+                        vals = [str(v).strip().lower() for v in val]
+                        candidates = candidates[
+                            candidates[col].str.strip().str.lower().isin(vals)
+                        ]
+                    else:
+                        candidates = candidates[
+                            candidates[col].str.strip().str.lower()
+                            == str(val).strip().lower()
+                        ]
+                else:
+                    if isinstance(val, list):
+                        candidates = candidates[candidates[col].isin(val)]
+                    else:
+                        candidates = candidates[candidates[col] == val]
+        return candidates
+
+    def recommend(self, user_id, top_n=5, opposite_gender=True, min_score=0.0, filters=None):
         self._assert_fitted()
         scores = self.engine.get_scores(user_id)
         scores = scores[scores >= min_score]
@@ -35,23 +69,17 @@ class VibeRecommender:
             opp = "Female" if tg == "Male" else "Male"
             candidates = candidates[candidates["gender"] == opp]
 
-        if filters:
-            for col, val in filters.items():
-                if val and col in candidates.columns:
-                    if isinstance(val, list):
-                        candidates = candidates[candidates[col].isin(val)]
-                    else:
-                        candidates = candidates[candidates[col] == val]
+        candidates = self._apply_filters(candidates, filters)
 
         ordered = [i for i in scores.index if i in candidates["id"].values][:top_n]
         if not ordered:
             return pd.DataFrame()
+
         result = candidates.set_index("id").loc[ordered].reset_index()
         result["similarity_score"] = [float(scores[i]) for i in result["id"]]
         return result
 
-    def recommend_new(self, profile: dict, top_n=5, opposite_gender=True,
-                      min_score=0.0, filters: dict = None) -> pd.DataFrame:
+    def recommend_new(self, profile, top_n=5, opposite_gender=True, min_score=0.0, filters=None):
         self._assert_fitted()
         vec = self.preprocessor.transform_single(profile, self.preprocessor.feature_columns)
         scores = self.engine.score_new_profile(vec.values, self.feature_df, self.raw_df["id"])
@@ -62,22 +90,17 @@ class VibeRecommender:
             opp = "Female" if profile["gender"] == "Male" else "Male"
             candidates = candidates[candidates["gender"] == opp]
 
-        if filters:
-            for col, val in filters.items():
-                if val and col in candidates.columns:
-                    if isinstance(val, list):
-                        candidates = candidates[candidates[col].isin(val)]
-                    else:
-                        candidates = candidates[candidates[col] == val]
+        candidates = self._apply_filters(candidates, filters)
 
         ordered = [i for i in scores.index if i in candidates["id"].values][:top_n]
         if not ordered:
             return pd.DataFrame()
+
         result = candidates.set_index("id").loc[ordered].reset_index()
         result["similarity_score"] = [float(scores[i]) for i in result["id"]]
         return result
 
-    def get_profile(self, user_id: int) -> dict:
+    def get_profile(self, user_id):
         self._assert_fitted()
         row = self.raw_df[self.raw_df["id"] == user_id]
         if row.empty:
