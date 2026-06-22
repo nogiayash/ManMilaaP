@@ -1,0 +1,501 @@
+id,name,gender,age,city,religion,education_stream,skin_colour,height_ft,weight_kg,interests,social_battery,texting_speed,humor_style,spontaneity_score,conflict_style,spiritual,music_genres,movie_categories
+1,Arjun Chaudhary,Male,25,Ahmedabad,Muslim,Medicine,Fair,5.7,47,Anime|Cooking,2,Late replier,Sarcastic,5,Confront Directly,No,Jazz|Folk,Biographical|Adventure|Action
+2,Ravi Chatterjee,Male,26,Chennai,Muslim,Law,Fair,5.0,51,Dancing|Photography|Sci-Fi|Cycling,5,Asynchronous,Pun-lover,1,Write It Out,No,Folk|Rap|Hip-Hop|Country,Historical|Romance
+3,Sachin Saxena,Male,20,Ahmedabad,Hindu,Management,Brown,5.5,98,Fitness|Dancing|Technology|Cooking,3,Asynchronous,Dry,5,Confront Directly,Yes,Classical|Rock|Bollywood,Animation|Comedy|Mystery|Sci-Fi
+4,Sachin Singh,Male,43,Chandigarh,Sikh,Science,Fair,5.2,81,Cooking|Yoga|Painting|Cycling,2,Depends on mood,Dry,2,Write It Out,No,Folk|Classical|Country|Rap,Comedy|Crime Thriller|Animation
+5,Kavya Gupta,Female,45,Hyderabad,Muslim,Commerce,Dark,5.7,69,Astronomy|Cycling|Movies|Photography|Gaming,1,Late replier,Self-deprecating,3,CoolDown First,No,Soft|Jazz|Devotional,Superhero|Historical|Horror|Animation
+6,Aayush Patel,Male,45,Lucknow,Buddhist,Pharmacy,Wheatish,5.1,93,Fashion|Movies|Gaming,5,Depends on mood,Observational,1,CoolDown First,No,Pop|Devotional|Country,Romance|Superhero|Historical|Documentary
+7,Neeraj Nair,Male,22,Coimbatore,Jain,Commerce,Brown,5.6,83,Cooking|Fashion|Astronomy|Music|Painting,3,Always online,Observational,1,Confront Directly,Yes,Hip-Hop|Devotional,Animation|Comedy|Fantasy|Adventure
+8,Siddharth Gupta,Male,25,Bangalore,Hindu,Law,Fair,5.6,62,Cooking|Fashion|Cricket|Yoga|Travel,4,Always online,Absurd,1,CoolDown First,No,Classical|Country|Jazz,Action|Mystery|Adventure|Biographical
+9,Rohan Mukherjee,Male,41,Chandigarh,Hindu,Arts,Wheatish,5.1,73,Gardening|Fitness|Photography,4,Fast Responder,Witty,4,Write It Out,Yes,Bollywood|EDM,Romance|Biographical
+10,Deepak Roy,Male,33,Coimbatore,Muslim,Management,Fair,5.1,45,Photography|Cycling|Music|Gardening|Yoga,2,Fast Responder,Self-deprecating,2,CoolDown First,Yes,Hip-Hop|Devotional|Rap|Folk,Animation|Adventure|Superhero
+11,Rohan Bhatia,Male,20,Kolkata,Hindu,Design,Fair,5.8,60,Historical|Technology|Travel|Sci-Fi|Anime,4,Late replier,Dark,3,Confront Directly,No,Rock|Classical,Mystery|Superhero
+12,Monika Bose,Female,42,Bangalore,Hindu,Architecture,Fair,5.0,58,Cricket|Dancing|Anime|Travel,3,Depends on mood,Dry,4,Write It Out,No,R&B|Bollywood|EDM|Devotional,Adventure|Animation|Horror|Mystery
+13,Rahul Pandey,Male,21,Hyderabad,Buddhist,Pharmacy,Wheatish,5.3,83,Reading|Cooking|Photography,5,Always online,Self-deprecating,1,CoolDown First,No,Devotional|Country|Hip-Hop,Mystery|Horror
+14,Amit Khanna,Male,40,Nagpur,Jain,Engineering,Fair,5.0,89,Fashion|Sci-Fi|Dancing,5,Late replier,Dry,4,Confront Directly,Yes,Hip-Hop|R&B|Devotional,Comedy|Mystery|Superhero
+15,Harsh Khanna,Male,45,Nagpur,Jain,Commerce,Wheatish,6.0,96,Gardening|Gaming|Fitness,3,Always online,Absurd,3,Confront Directly,Yes,Rap|Devotional|Jazz,Comedy|Adventure
+16,Deepika Agarwal,Female,44,Ahmedabad,Muslim,Engineering,Wheatish,5.4,62,Photography|Dancing,5,Always online,Dark,1,CoolDown First,No,Folk|Rock,Romance|Fantasy
+17,Deepika Bose,Female,31,Guwahati,Jain,Medicine,Dark,6.1,57,Sci-Fi|Gardening|Gaming|Movies,5,Fast Responder,Dark,4,CoolDown First,No,Hip-Hop|Bollywood|Romantic|Indie,Animation|Horror|Mystery
+18,Aishwarya Mukherjee,Female,40,Lucknow,Jain,Commerce,Wheatish,5.4,69,Astronomy|Technology|Music,4,Late replier,Sarcastic,3,Avoid,Yes,R&B|Folk|Rap,Sci-Fi|Documentary|Adventure|Biographical
+19,Aayush Malhotra,Male,43,Kolkata,Buddhist,Medicine,Brown,5.6,85,Anime|Travel|Music|Technology,2,Fast Responder,Sarcastic,1,Confront Directly,No,Rap|R&B|Romantic|Jazz,Superhero|Mystery|Fantasy
+20,Vishal Ahuja,Male,30,Ahmedabad,Muslim,Engineering,Fair,5.9,59,Movies|Cycling|Sci-Fi,5,Fast Responder,Witty,4,Confront Directly,No,EDM|Country|Folk|Hip-Hop,Fantasy|Adventure|Historical
+21,Sanika Sinha,Female,23,Coimbatore,Sikh,Science,Wheatish,6.0,62,Travel|Photography|Cycling|Anime|Music,2,Depends on mood,Dark,3,Write It Out,Yes,Soft|Pop,Historical|Crime Thriller|Superhero
+22,Siddharth Roy,Male,31,Chandigarh,Jain,Architecture,Dark,5.0,98,Painting|Technology|Gaming|Astronomy|Yoga,1,Depends on mood,Self-deprecating,4,Talk It Out,Yes,Pop|Rock|Classical,Action|Drama|Sci-Fi
+23,Simran Kapoor,Female,22,Guwahati,Jain,Engineering,Dark,5.7,87,Anime|Gardening,2,Always online,Dry,1,Avoid,No,Pop|Jazz|Hip-Hop,Biographical|Drama|Horror
+24,Aditi Joshi,Female,33,Delhi,Buddhist,Pharmacy,Fair,6.2,67,Anime|Sci-Fi|Gaming,2,Fast Responder,Sarcastic,5,Confront Directly,Yes,Jazz|Bollywood,Fantasy|Comedy
+25,Aditi Ghosh,Female,23,Guwahati,Jain,Medicine,Wheatish,6.2,51,Music|Technology,4,Always online,Absurd,1,Write It Out,Yes,Indie|R&B,Adventure|Mystery|Fantasy
+26,Shivam Singh,Male,29,Patna,Sikh,Law,Fair,5.6,66,Gardening|Yoga,1,Always online,Dark,4,Confront Directly,No,Indie|EDM,Horror|Fantasy|Biographical|Animation
+27,Monika Sen,Female,44,Bhubaneswar,Christian,Law,Wheatish,6.0,50,Cycling|Travel|Astronomy|Painting,3,Asynchronous,Observational,3,Confront Directly,No,Hip-Hop|R&B,Sci-Fi|Horror|Fantasy
+28,Sanika Sharma,Female,34,Pune,Hindu,Arts,Dark,5.5,93,Yoga|Astronomy|Cycling,1,Asynchronous,Self-deprecating,2,Talk It Out,Yes,Bollywood|Folk|Hip-Hop,Animation|Superhero|Sci-Fi
+29,Sanika Chatterjee,Female,29,Surat,Christian,Science,Brown,5.2,91,Reading|Historical|Fashion,2,Fast Responder,Absurd,4,Avoid,No,Rap|Pop,Comedy|Sci-Fi|Crime Thriller
+30,Priya Dhawan,Female,22,Jaipur,Hindu,Engineering,Brown,5.8,53,Historical|Gaming|Music|Yoga|Movies,4,Depends on mood,Dry,1,Avoid,No,Rap|Romantic,Documentary|Romance|Fantasy
+31,Akash Reddy,Male,43,Bhubaneswar,Christian,Medicine,Wheatish,5.1,93,Astronomy|Travel|Movies|Painting|Cycling,4,Depends on mood,Pun-lover,3,Write It Out,Yes,Indie|Romantic|R&B|Pop,Comedy|Horror|Mystery|Romance
+32,Vikas Pillai,Male,35,Bangalore,Muslim,Engineering,Dark,5.5,83,Music|Sci-Fi|Travel|Astronomy|Movies,4,Asynchronous,Absurd,3,Write It Out,Yes,Romantic|EDM|Pop,Crime Thriller|Horror|Superhero|Romance
+33,Deepak Agarwal,Male,37,Bhubaneswar,Christian,Architecture,Fair,5.5,64,Photography|Movies|Fashion|Yoga|Cycling,1,Late replier,Sarcastic,4,Avoid,No,Romantic|Pop,Adventure|Superhero|Fantasy|Biographical
+34,Rajesh Luthra,Male,19,Kolkata,Sikh,Pharmacy,Dark,6.1,56,Yoga|Anime|Astronomy|Dancing|Gardening,3,Depends on mood,Witty,2,Avoid,No,Jazz|Rock|Bollywood|Classical,Action|Documentary|Romance|Sci-Fi
+35,Aishwarya Mehta,Female,42,Indore,Jain,Engineering,Dark,5.4,57,Astronomy|Yoga|Cycling|Sci-Fi,2,Depends on mood,Dry,3,Talk It Out,No,Devotional|Bollywood,Biographical|Comedy|Historical|Crime Thriller
+36,Sanika Sharma,Female,35,Nagpur,Hindu,Arts,Fair,5.5,52,Yoga|Music|Movies,3,Always online,Observational,4,Confront Directly,No,Soft|Classical|Pop|Folk,Historical|Crime Thriller|Romance|Horror
+37,Bhavna Bhatia,Female,26,Delhi,Christian,Science,Dark,6.0,73,Dancing|Reading|Fashion|Painting|Cycling,3,Fast Responder,Absurd,5,Talk It Out,Yes,Devotional|Hip-Hop|Indie,Historical|Biographical|Drama
+38,Anjali Ahuja,Female,19,Chennai,Jain,Design,Brown,6.0,100,Historical|Movies|Cycling|Gaming|Cricket,4,Fast Responder,Witty,4,Avoid,No,Indie|Classical|Bollywood|Romantic,Adventure|Mystery|Animation
+39,Aishwarya Ahuja,Female,45,Patna,Hindu,Design,Fair,5.2,88,Travel|Anime|Gardening|Historical,1,Always online,Dry,3,CoolDown First,Yes,R&B|Devotional|Rock,Sci-Fi|Drama|Crime Thriller
+40,Prateek Roy,Male,36,Kolkata,Muslim,Commerce,Fair,5.7,69,Yoga|Technology|Cricket,2,Always online,Self-deprecating,4,Avoid,Yes,Country|Rock|Bollywood,Crime Thriller|Romance|Documentary|Sci-Fi
+41,Komal Pandey,Female,32,Lucknow,Muslim,Management,Dark,5.0,69,Technology|Music|Astronomy|Gaming,4,Depends on mood,Sarcastic,5,CoolDown First,No,R&B|Country|Pop,Biographical|Sci-Fi|Comedy|Mystery
+42,Ishan Pandey,Male,39,Chennai,Buddhist,Medicine,Fair,5.3,73,Technology|Dancing,2,Asynchronous,Self-deprecating,3,Talk It Out,Yes,Soft|R&B,Superhero|Sci-Fi|Animation|Biographical
+43,Simran Pandey,Female,44,Coimbatore,Christian,Law,Fair,5.5,49,Travel|Painting|Fashion,3,Asynchronous,Pun-lover,1,Avoid,Yes,Hip-Hop|Bollywood|Indie,Horror|Fantasy|Drama|Mystery
+44,Divya Mishra,Female,33,Delhi,Jain,Pharmacy,Brown,6.1,59,Cycling|Music,4,Asynchronous,Dry,1,CoolDown First,No,Romantic|Country|Pop,Crime Thriller|Drama|Documentary|Sci-Fi
+45,Uma Reddy,Female,31,Hyderabad,Sikh,Design,Dark,6.1,62,Dancing|Cooking,4,Always online,Absurd,3,CoolDown First,No,Country|Bollywood|Hip-Hop|Devotional,Horror|Comedy|Romance
+46,Kavya Menon,Female,38,Guwahati,Hindu,Engineering,Brown,5.2,53,Anime|Fashion|Cooking,5,Fast Responder,Absurd,3,Confront Directly,Yes,Rap|Soft|Country,Horror|Biographical|Crime Thriller|Romance
+47,Rahul Sharma,Male,29,Ahmedabad,Jain,Law,Fair,5.1,48,Gardening|Movies|Historical,1,Always online,Observational,3,Write It Out,Yes,EDM|Pop|Folk,Historical|Biographical
+48,Monika Verma,Female,19,Coimbatore,Sikh,Management,Fair,5.5,73,Anime|Reading,5,Fast Responder,Witty,2,Avoid,No,Folk|EDM|Rock,Animation|Fantasy|Drama
+49,Nikhil Khanna,Male,41,Pune,Sikh,Architecture,Wheatish,5.4,97,Painting|Gardening|Historical|Reading|Technology,3,Depends on mood,Dark,2,Talk It Out,Yes,Rap|Romantic,Drama|Romance
+50,Shreya Khanna,Female,19,Bhubaneswar,Jain,Pharmacy,Brown,5.8,71,Gardening|Sci-Fi|Music|Fashion,3,Asynchronous,Absurd,2,Talk It Out,Yes,Hip-Hop|Rap,Sci-Fi|Romance|Biographical|Horror
+51,Ravi Khanna,Male,42,Guwahati,Jain,Pharmacy,Fair,5.7,87,Gaming|Fitness|Photography|Music,3,Depends on mood,Sarcastic,2,Confront Directly,No,Soft|Indie,Action|Romance|Historical|Animation
+52,Vishal Roy,Male,32,Chandigarh,Muslim,Law,Brown,5.8,94,Sci-Fi|Cricket,2,Late replier,Sarcastic,1,Avoid,No,Classical|Jazz|Folk|Rap,Horror|Comedy|Biographical
+53,Harsh Sen,Male,21,Lucknow,Buddhist,Design,Dark,5.6,64,Travel|Painting,5,Asynchronous,Sarcastic,2,Avoid,Yes,R&B|Rock,Sci-Fi|Romance|Action
+54,Komal Pillai,Female,22,Indore,Jain,Arts,Brown,5.0,100,Gardening|Gaming,4,Asynchronous,Dark,5,Talk It Out,No,Bollywood|Classical|Rock|Romantic,Action|Sci-Fi|Crime Thriller
+55,Esha Joshi,Female,31,Hyderabad,Muslim,Management,Dark,5.6,70,Reading|Travel|Astronomy|Fitness,1,Late replier,Witty,5,Write It Out,Yes,Hip-Hop|Indie|Bollywood,Comedy|Romance
+56,Abhishek Iyer,Male,23,Guwahati,Muslim,Medicine,Wheatish,6.1,85,Cycling|Technology|Astronomy|Reading|Movies,2,Always online,Witty,4,Talk It Out,No,Folk|Devotional|Hip-Hop,Romance|Horror|Documentary|Biographical
+57,Rohan Ghosh,Male,44,Lucknow,Hindu,Medicine,Dark,5.5,80,Cycling|Technology,2,Depends on mood,Observational,5,Confront Directly,Yes,Romantic|R&B|Hip-Hop,Romance|Animation|Mystery|Crime Thriller
+58,Vikas Sinha,Male,32,Kochi,Jain,Design,Wheatish,5.4,63,Gardening|Reading|Sci-Fi|Technology|Anime,3,Asynchronous,Pun-lover,3,Avoid,Yes,Romantic|Folk|Bollywood,Superhero|Sci-Fi
+59,Hina Nair,Female,37,Bangalore,Christian,Pharmacy,Dark,5.7,66,Movies|Anime|Gardening,5,Depends on mood,Sarcastic,3,Avoid,Yes,Hip-Hop|R&B,Comedy|Superhero|Crime Thriller
+60,Siddharth Saxena,Male,45,Hyderabad,Jain,Pharmacy,Fair,5.8,94,Astronomy|Painting|Cricket,2,Fast Responder,Dry,4,CoolDown First,No,Bollywood|Indie|Pop,Fantasy|Horror|Biographical
+61,Tanvi Dhawan,Female,25,Lucknow,Sikh,Arts,Brown,5.8,81,Cycling|Music|Painting|Movies|Gardening,2,Fast Responder,Dry,3,CoolDown First,No,EDM|Romantic|Indie,Adventure|Romance|Horror|Superhero
+62,Rajesh Sinha,Male,34,Chennai,Sikh,Medicine,Wheatish,6.0,67,Gardening|Sci-Fi,4,Late replier,Dark,2,Talk It Out,Yes,Pop|Devotional|Hip-Hop,Adventure|Historical
+63,Anjali Nair,Female,19,Lucknow,Sikh,Commerce,Dark,5.5,45,Gaming|Photography,2,Fast Responder,Pun-lover,1,Avoid,Yes,Romantic|Devotional|Pop,Mystery|Biographical|Fantasy
+64,Pooja Mehta,Female,44,Coimbatore,Jain,Pharmacy,Fair,5.7,81,Cricket|Music|Gardening,1,Late replier,Dark,2,Write It Out,No,Bollywood|Country,Animation|Sci-Fi
+65,Prateek Dhawan,Male,34,Kochi,Jain,Engineering,Dark,6.0,47,Dancing|Photography|Gaming|Astronomy|Anime,3,Fast Responder,Witty,5,Avoid,Yes,Hip-Hop|EDM,Adventure|Mystery|Crime Thriller
+66,Natasha Pillai,Female,43,Chennai,Hindu,Architecture,Fair,5.3,47,Sci-Fi|Reading|Music,5,Always online,Observational,3,CoolDown First,Yes,Hip-Hop|Rap|R&B,Adventure|Mystery
+67,Swati Mehta,Female,43,Bhopal,Sikh,Management,Dark,6.1,69,Fitness|Yoga|Technology|Dancing,5,Depends on mood,Witty,4,CoolDown First,No,Rap|Soft|EDM|Rock,Romance|Superhero|Sci-Fi
+68,Ritika Sinha,Female,37,Nagpur,Muslim,Architecture,Brown,5.5,91,Astronomy|Gardening|Photography|Sci-Fi,1,Always online,Dark,5,Confront Directly,Yes,Rap|Folk,Biographical|Documentary|Action|Crime Thriller
+69,Vikas Ghosh,Male,29,Indore,Jain,Engineering,Wheatish,5.8,68,Cycling|Anime|Cricket|Movies,3,Always online,Dark,3,Confront Directly,Yes,Indie|Soft,Animation|Drama|Superhero
+70,Abhishek Pandey,Male,40,Surat,Muslim,Design,Brown,5.8,76,Historical|Cricket|Anime,4,Fast Responder,Observational,1,Avoid,No,Romantic|EDM|Rap|Rock,Adventure|Crime Thriller|Historical
+71,Mohit Bhatia,Male,25,Hyderabad,Muslim,Commerce,Wheatish,5.9,46,Fashion|Technology|Dancing|Cycling,5,Fast Responder,Witty,1,Avoid,No,Indie|Jazz|EDM|Classical,Adventure|Fantasy|Romance
+72,Pranav Kumar,Male,32,Surat,Buddhist,Pharmacy,Brown,5.1,98,Cricket|Gardening|Movies,1,Asynchronous,Dry,3,Confront Directly,Yes,Country|Indie|Pop,Animation|Horror|Romance
+73,Ishita Khanna,Female,26,Chennai,Buddhist,Science,Fair,5.6,55,Fitness|Reading|Sci-Fi,1,Asynchronous,Sarcastic,5,Avoid,Yes,Classical|Folk|Bollywood|Devotional,Superhero|Mystery|Animation
+74,Ritika Malhotra,Female,25,Indore,Christian,Architecture,Fair,5.8,55,Gardening|Yoga|Cycling|Cooking|Reading,5,Fast Responder,Dark,3,Avoid,No,R&B|Hip-Hop,Animation|Romance|Sci-Fi|Comedy
+75,Neha Chaudhary,Female,32,Ahmedabad,Muslim,Medicine,Fair,5.3,69,Travel|Fitness|Reading|Fashion|Cooking,2,Always online,Observational,4,Avoid,No,Romantic|Classical,Documentary|Comedy|Adventure|Fantasy
+76,Riya Gupta,Female,27,Coimbatore,Jain,Architecture,Brown,5.6,99,Gardening|Cricket,3,Depends on mood,Pun-lover,3,CoolDown First,No,Folk|EDM,Sci-Fi|Animation
+77,Pooja Banerjee,Female,34,Surat,Jain,Science,Fair,5.1,51,Dancing|Reading|Fashion|Astronomy|Cricket,2,Late replier,Pun-lover,5,CoolDown First,Yes,Soft|Indie,Biographical|Documentary|Animation
+78,Anjali Tandon,Female,34,Chennai,Christian,Design,Brown,5.1,84,Technology|Reading|Movies|Fashion,5,Always online,Self-deprecating,4,CoolDown First,No,Bollywood|Romantic|Classical,Horror|Biographical|Historical|Adventure
+79,Kartik Malhotra,Male,26,Bhubaneswar,Jain,Arts,Fair,5.7,55,Cricket|Travel|Sci-Fi|Historical|Cooking,1,Always online,Dark,4,Confront Directly,No,Pop|Classical|EDM|Folk,Adventure|Superhero|Historical
+80,Rahul Chopra,Male,24,Patna,Christian,Architecture,Dark,5.3,56,Fashion|Reading|Astronomy|Dancing|Photography,5,Always online,Absurd,2,Avoid,No,Rock|R&B,Historical|Comedy|Superhero
+81,Aishwarya Malhotra,Female,29,Patna,Buddhist,Science,Brown,5.1,88,Painting|Dancing|Cricket|Music|Sci-Fi,3,Asynchronous,Dark,4,Avoid,No,Pop|Rap,Horror|Animation|Historical|Superhero
+82,Aman Walia,Male,41,Bhubaneswar,Muslim,Arts,Fair,5.8,78,Travel|Sci-Fi|Historical,4,Depends on mood,Observational,1,Confront Directly,Yes,Country|Soft|Classical|Bollywood,Documentary|Mystery|Comedy
+83,Aishwarya Saxena,Female,38,Mumbai,Hindu,Design,Wheatish,5.6,91,Fitness|Gardening,2,Asynchronous,Pun-lover,4,Confront Directly,No,Devotional|Rock,Fantasy|Romance|Sci-Fi|Horror
+84,Radhika Chopra,Female,33,Chennai,Jain,Architecture,Brown,5.2,52,Fitness|Cycling|Photography|Astronomy,1,Depends on mood,Self-deprecating,5,Confront Directly,Yes,Rap|Bollywood|Classical|R&B,Sci-Fi|Romance|Drama|Mystery
+85,Suresh Nair,Male,33,Chandigarh,Muslim,Engineering,Brown,5.4,73,Reading|Music|Gaming|Photography,3,Fast Responder,Sarcastic,1,Talk It Out,No,Classical|Bollywood,Superhero|Historical|Biographical|Horror
+86,Sandeep Ghosh,Male,37,Ahmedabad,Muslim,Commerce,Dark,5.1,92,Gardening|Fashion|Yoga|Cooking,2,Late replier,Witty,5,Talk It Out,No,Country|Folk,Action|Adventure
+87,Shivam Dhawan,Male,22,Kolkata,Christian,Pharmacy,Dark,5.1,58,Anime|Movies|Cycling|Sci-Fi|Fashion,2,Late replier,Pun-lover,4,Write It Out,Yes,Jazz|Bollywood|R&B|Rock,Action|Drama|Horror|Superhero
+88,Ayaan Kumar,Male,19,Nagpur,Christian,Medicine,Fair,6.1,49,Sci-Fi|Music|Gardening|Fitness|Cricket,4,Depends on mood,Pun-lover,4,Talk It Out,No,Bollywood|Country,Crime Thriller|Mystery|Sci-Fi|Romance
+89,Neeraj Mukherjee,Male,34,Chennai,Buddhist,Arts,Fair,5.9,64,Fashion|Gardening|Astronomy|Painting|Travel,2,Always online,Dark,2,Avoid,Yes,R&B|Romantic|Devotional|Bollywood,Fantasy|Biographical|Action
+90,Gaurav Kumar,Male,21,Guwahati,Hindu,Architecture,Fair,5.2,47,Cycling|Travel|Fashion|Cooking|Sci-Fi,2,Late replier,Self-deprecating,2,Write It Out,No,Folk|R&B|Bollywood|Hip-Hop,Horror|Crime Thriller
+91,Yash Agarwal,Male,26,Mumbai,Jain,Design,Wheatish,5.7,72,Sci-Fi|Dancing|Painting|Movies|Reading,4,Always online,Dry,3,Talk It Out,Yes,Jazz|Pop|Rap|Rock,Crime Thriller|Biographical|Documentary|Action
+92,Jyoti Khanna,Female,34,Chennai,Sikh,Arts,Brown,5.2,86,Cycling|Dancing,1,Late replier,Absurd,1,Avoid,No,Folk|Country|Devotional|Romantic,Biographical|Superhero
+93,Dev Menon,Male,45,Chandigarh,Christian,Engineering,Wheatish,6.1,92,Yoga|Travel,5,Fast Responder,Pun-lover,2,Write It Out,No,Classical|Jazz|EDM,Sci-Fi|Horror|Adventure|Superhero
+94,Monika Patel,Female,43,Coimbatore,Christian,Arts,Brown,5.3,47,Cricket|Gaming|Photography,5,Late replier,Pun-lover,3,Confront Directly,Yes,Pop|Classical|Folk,Documentary|Animation
+95,Aditi Ahuja,Female,41,Coimbatore,Sikh,Commerce,Brown,5.1,91,Fitness|Fashion|Sci-Fi|Movies|Technology,1,Asynchronous,Sarcastic,4,Confront Directly,Yes,Indie|Soft,Comedy|Animation
+96,Esha Gupta,Female,37,Guwahati,Sikh,Architecture,Fair,4.9,80,Gaming|Astronomy|Movies|Photography|Music,1,Late replier,Pun-lover,2,CoolDown First,Yes,Soft|Pop|Rap|Folk,Horror|Adventure|Sci-Fi|Superhero
+97,Kavya Ghosh,Female,30,Surat,Jain,Arts,Wheatish,5.3,97,Sci-Fi|Anime,4,Always online,Pun-lover,5,Talk It Out,Yes,Devotional|Indie|Soft|Romantic,Adventure|Drama|Mystery
+98,Tanya Patel,Female,34,Mumbai,Muslim,Arts,Dark,5.3,49,Fashion|Technology|Sci-Fi|Fitness,3,Asynchronous,Absurd,5,Confront Directly,No,Rock|Soft,Comedy|Fantasy|Drama|Mystery
+99,Garima Nair,Female,43,Bangalore,Jain,Law,Fair,5.0,59,Reading|Painting,3,Asynchronous,Self-deprecating,4,Talk It Out,Yes,EDM|Classical|Rap,Mystery|Fantasy
+100,Kavya Walia,Female,27,Ahmedabad,Buddhist,Medicine,Fair,5.2,69,Painting|Reading|Dancing,1,Asynchronous,Sarcastic,3,Talk It Out,No,Romantic|Soft|Country,Drama|Documentary
+101,Divya Verma,Female,20,Bhopal,Jain,Medicine,Brown,6.0,45,Gardening|Painting|Anime|Travel,5,Late replier,Dry,4,Confront Directly,Yes,Rock|Country|Jazz,Romance|Crime Thriller
+102,Swati Roy,Female,27,Coimbatore,Hindu,Law,Brown,6.1,91,Astronomy|Cooking|Cycling|Historical|Cricket,3,Asynchronous,Pun-lover,3,Write It Out,No,Jazz|Hip-Hop|Classical,Fantasy|Crime Thriller|Horror|Sci-Fi
+103,Dev Bose,Male,23,Indore,Christian,Science,Dark,6.2,95,Reading|Painting|Photography,4,Depends on mood,Witty,5,Confront Directly,Yes,R&B|EDM|Devotional|Indie,Historical|Comedy|Documentary
+104,Pooja Roy,Female,39,Coimbatore,Muslim,Science,Wheatish,5.2,54,Painting|Anime|Cycling|Yoga|Astronomy,5,Late replier,Pun-lover,5,CoolDown First,No,Country|R&B|EDM|Folk,Superhero|Romance|Adventure|Comedy
+105,Simran Walia,Female,19,Bhubaneswar,Buddhist,Management,Brown,6.2,72,Gaming|Historical,3,Fast Responder,Absurd,4,Avoid,No,R&B|Bollywood|Folk,Animation|Crime Thriller|Sci-Fi|Action
+106,Divya Saxena,Female,31,Bangalore,Hindu,Commerce,Brown,5.3,74,Movies|Yoga|Dancing,4,Asynchronous,Observational,4,Avoid,Yes,Devotional|R&B|Indie,Action|Adventure
+107,Divya Rao,Female,41,Ahmedabad,Jain,Commerce,Wheatish,5.3,72,Travel|Painting|Fitness|Fashion|Gardening,4,Asynchronous,Absurd,4,Write It Out,No,Devotional|Indie|Pop,Horror|Biographical
+108,Shivam Patel,Male,43,Patna,Muslim,Law,Brown,5.2,52,Yoga|Movies|Reading|Painting,5,Always online,Witty,3,Avoid,No,Soft|Rap|Bollywood|Indie,Superhero|Fantasy|Adventure
+109,Rahul Bose,Male,21,Ahmedabad,Christian,Medicine,Wheatish,5.4,54,Gardening|Cricket|Painting|Astronomy|Fitness,4,Late replier,Dry,5,Confront Directly,No,Soft|Country|Hip-Hop,Fantasy|Action|Sci-Fi
+110,Kabir Nair,Male,24,Indore,Jain,Pharmacy,Dark,5.4,76,Cycling|Yoga|Fitness|Anime|Gaming,2,Depends on mood,Sarcastic,3,Confront Directly,No,R&B|Jazz,Historical|Biographical|Adventure|Documentary
+111,Shivam Mehta,Male,26,Patna,Christian,Pharmacy,Fair,5.9,73,Gardening|Historical|Travel,3,Asynchronous,Observational,3,Avoid,Yes,Rap|Romantic|R&B,Comedy|Biographical
+112,Zara Sen,Female,23,Guwahati,Muslim,Arts,Wheatish,5.9,81,Fashion|Photography|Astronomy|Fitness,3,Depends on mood,Self-deprecating,5,Avoid,Yes,R&B|Country,Superhero|Action|Horror
+113,Rahul Tiwari,Male,22,Chandigarh,Muslim,Management,Dark,5.1,85,Gardening|Painting|Cycling|Anime,1,Always online,Self-deprecating,3,Talk It Out,No,Folk|Devotional|R&B,Romance|Historical|Documentary|Mystery
+114,Pooja Dhawan,Female,30,Pune,Sikh,Arts,Dark,5.2,98,Reading|Fashion|Cricket|Yoga,3,Asynchronous,Sarcastic,1,Talk It Out,Yes,Country|Rap,Documentary|Superhero
+115,Ravi Iyer,Male,40,Chennai,Buddhist,Science,Wheatish,6.0,62,Dancing|Photography,1,Depends on mood,Dry,1,Talk It Out,No,Indie|R&B|Pop|Classical,Romance|Historical|Superhero|Action
+116,Dev Kumar,Male,22,Bhubaneswar,Muslim,Pharmacy,Dark,4.9,89,Historical|Gardening|Cricket|Yoga,1,Fast Responder,Pun-lover,1,CoolDown First,Yes,Hip-Hop|Rock|Soft,Biographical|Adventure|Superhero
+117,Akash Kumar,Male,34,Bhubaneswar,Hindu,Design,Wheatish,5.5,91,Cricket|Gardening|Cycling,2,Asynchronous,Witty,2,CoolDown First,No,Classical|Hip-Hop|R&B,Comedy|Horror
+118,Vikas Khanna,Male,37,Guwahati,Buddhist,Design,Brown,5.9,89,Music|Cooking,5,Late replier,Absurd,4,Avoid,Yes,Jazz|Classical,Comedy|Documentary
+119,Prateek Sharma,Male,29,Chandigarh,Muslim,Management,Dark,5.4,88,Yoga|Anime|Gaming,5,Asynchronous,Sarcastic,3,Confront Directly,Yes,R&B|Classical,Horror|Mystery|Historical|Animation
+120,Komal Mukherjee,Female,20,Patna,Jain,Design,Wheatish,5.3,64,Movies|Cooking,2,Late replier,Dark,4,Write It Out,Yes,Indie|Classical|Country,Action|Comedy
+121,Ravi Mehta,Male,32,Guwahati,Jain,Engineering,Brown,5.8,87,Historical|Gaming|Cricket,1,Fast Responder,Observational,3,Write It Out,No,Hip-Hop|Soft,Biographical|Adventure|Horror|Historical
+122,Arjun Chatterjee,Male,43,Nagpur,Christian,Pharmacy,Fair,5.2,81,Yoga|Cycling,5,Depends on mood,Sarcastic,4,Write It Out,Yes,Soft|Rock|R&B,Superhero|Fantasy
+123,Sachin Bhatia,Male,18,Mumbai,Hindu,Arts,Fair,5.5,69,Fitness|Sci-Fi|Fashion,4,Fast Responder,Dark,2,Talk It Out,No,Rap|Romantic|Folk,Romance|Animation|Mystery
+124,Suresh Mishra,Male,43,Kochi,Hindu,Management,Fair,6.0,100,Music|Reading|Anime|Cycling,1,Depends on mood,Absurd,3,Write It Out,No,Folk|Pop|Jazz|Hip-Hop,Documentary|Biographical|Adventure|Comedy
+125,Akash Sharma,Male,31,Delhi,Muslim,Pharmacy,Brown,5.7,89,Reading|Gaming,4,Depends on mood,Witty,2,Write It Out,Yes,Jazz|Devotional|Soft,Horror|Romance|Action|Comedy
+126,Esha Kapoor,Female,41,Bangalore,Jain,Medicine,Wheatish,5.7,70,Technology|Astronomy,1,Always online,Dry,2,Avoid,No,Country|R&B|Classical,Adventure|Historical|Sci-Fi|Biographical
+127,Swati Mishra,Female,20,Pune,Muslim,Design,Fair,5.1,55,Cycling|Reading|Gardening|Historical|Dancing,2,Always online,Self-deprecating,4,Avoid,Yes,Soft|R&B,Horror|Adventure|Historical|Biographical
+128,Gaurav Bose,Male,22,Bangalore,Buddhist,Arts,Brown,5.4,48,Photography|Fitness|Gaming|Painting,4,Late replier,Absurd,1,Talk It Out,Yes,Romantic|Devotional,Adventure|Biographical
+129,Rahul Iyer,Male,44,Indore,Christian,Medicine,Brown,6.1,49,Anime|Cooking,4,Fast Responder,Witty,3,CoolDown First,Yes,Devotional|Soft|Folk,Adventure|Historical|Drama
+130,Sneha Banerjee,Female,39,Nagpur,Muslim,Law,Wheatish,6.1,62,Cycling|Cricket|Sci-Fi|Travel,3,Always online,Pun-lover,5,Talk It Out,Yes,Rock|Classical,Drama|Comedy
+131,Neeraj Verma,Male,30,Bhopal,Sikh,Pharmacy,Dark,5.3,81,Painting|Photography|Fitness|Gaming,3,Late replier,Absurd,1,Avoid,Yes,EDM|Hip-Hop|R&B,Comedy|Crime Thriller|Romance|Superhero
+132,Rajesh Dhawan,Male,44,Mumbai,Muslim,Design,Dark,5.4,98,Fitness|Travel|Reading,3,Late replier,Sarcastic,3,Write It Out,Yes,Pop|Rap|R&B|Jazz,Horror|Crime Thriller|Documentary|Action
+133,Rohan Mishra,Male,37,Ahmedabad,Hindu,Pharmacy,Dark,4.9,84,Cricket|Reading|Fitness,3,Asynchronous,Sarcastic,2,Write It Out,Yes,Rap|EDM,Romance|Sci-Fi|Historical
+134,Uma Patel,Female,28,Lucknow,Christian,Commerce,Wheatish,5.9,72,Reading|Fitness|Fashion|Dancing|Travel,5,Fast Responder,Pun-lover,3,Avoid,Yes,Indie|Devotional,Fantasy|Drama|Biographical|Superhero
+135,Suresh Tandon,Male,28,Guwahati,Muslim,Design,Fair,6.1,54,Anime|Travel|Dancing|Reading,2,Asynchronous,Dark,4,CoolDown First,No,Pop|Indie,Sci-Fi|Horror
+136,Rakesh Gupta,Male,30,Surat,Buddhist,Management,Wheatish,6.0,76,Dancing|Fashion|Painting|Historical|Yoga,5,Fast Responder,Dry,4,CoolDown First,Yes,Devotional|Hip-Hop|Rock,Romance|Sci-Fi
+137,Vishal Rao,Male,41,Bangalore,Jain,Medicine,Brown,5.7,84,Gaming|Gardening|Fitness|Technology|Fashion,1,Asynchronous,Dark,2,Confront Directly,No,EDM|Indie|Rap|Country,Mystery|Horror|Adventure
+138,Aman Gupta,Male,30,Bhubaneswar,Jain,Architecture,Wheatish,5.0,45,Anime|Music|Yoga|Cooking|Historical,1,Fast Responder,Dry,3,CoolDown First,No,Rock|R&B,Documentary|Superhero|Mystery
+139,Kavya Dhawan,Female,30,Kolkata,Christian,Management,Brown,5.1,47,Cycling|Astronomy|Photography|Travel,3,Late replier,Sarcastic,2,CoolDown First,Yes,Hip-Hop|R&B|EDM|Classical,Comedy|Animation|Action|Drama
+140,Radhika Malhotra,Female,36,Ahmedabad,Sikh,Science,Fair,5.4,99,Movies|Technology,5,Late replier,Dry,1,Talk It Out,Yes,Pop|R&B,Crime Thriller|Action
+141,Kavya Sen,Female,24,Chennai,Jain,Science,Brown,6.1,96,Anime|Painting,5,Always online,Dark,3,Write It Out,No,R&B|Indie,Fantasy|Animation|Biographical|Drama
+142,Yash Reddy,Male,22,Bhubaneswar,Jain,Design,Fair,6.1,81,Music|Fashion,3,Always online,Self-deprecating,4,Talk It Out,No,Soft|Rock,Crime Thriller|Fantasy|Adventure
+143,Ananya Mukherjee,Female,28,Ahmedabad,Hindu,Architecture,Brown,6.1,46,Music|Astronomy|Photography|Yoga,1,Fast Responder,Dry,3,Talk It Out,No,Indie|Classical|Folk,Romance|Comedy|Documentary|Adventure
+144,Ojaswi Chopra,Female,45,Bhopal,Hindu,Pharmacy,Wheatish,5.0,90,Cricket|Movies|Gaming|Fitness|Cooking,2,Asynchronous,Absurd,1,Talk It Out,Yes,Indie|Pop|Rock,Adventure|Documentary|Animation
+145,Neha Verma,Female,25,Bhopal,Sikh,Design,Dark,5.1,100,Technology|Fashion|Dancing|Astronomy|Fitness,3,Asynchronous,Self-deprecating,1,Talk It Out,Yes,Rap|Folk,Adventure|Comedy
+146,Gaurav Chaudhary,Male,38,Nagpur,Jain,Engineering,Fair,5.5,53,Astronomy|Gaming|Travel,3,Late replier,Self-deprecating,3,Talk It Out,No,Jazz|Rock|Pop,Horror|Mystery|Animation
+147,Uma Patel,Female,18,Kochi,Buddhist,Law,Brown,5.3,51,Anime|Reading|Photography|Technology|Fashion,3,Depends on mood,Absurd,2,Write It Out,Yes,R&B|Rap,Drama|Mystery|Sci-Fi|Adventure
+148,Arjun Ahuja,Male,27,Jaipur,Sikh,Management,Dark,5.9,82,Reading|Travel|Fashion,4,Depends on mood,Self-deprecating,2,Write It Out,Yes,Romantic|Jazz|Soft,Horror|Historical|Biographical|Animation
+149,Kunal Joshi,Male,25,Bhopal,Muslim,Science,Dark,5.9,66,Photography|Technology|Music|Cycling,1,Always online,Sarcastic,5,Write It Out,Yes,Country|Pop|EDM,Adventure|Mystery
+150,Qudsia Agarwal,Female,31,Mumbai,Muslim,Commerce,Wheatish,5.3,81,Cricket|Reading|Fitness|Anime|Yoga,3,Fast Responder,Dark,1,CoolDown First,No,Pop|R&B|Rap,Fantasy|Biographical
+151,Kabir Joshi,Male,22,Guwahati,Sikh,Management,Dark,5.5,75,Gaming|Sci-Fi|Fashion|Cooking|Dancing,1,Depends on mood,Absurd,1,CoolDown First,Yes,Indie|Hip-Hop,Crime Thriller|Romance|Drama
+152,Simran Kumar,Female,44,Mumbai,Christian,Science,Dark,5.8,83,Gardening|Cricket|Reading|Yoga,3,Fast Responder,Dry,4,CoolDown First,Yes,Indie|Soft,Historical|Action
+153,Nikhil Ghosh,Male,40,Mumbai,Sikh,Science,Fair,5.7,48,Gaming|Sci-Fi,1,Always online,Observational,4,CoolDown First,No,Indie|Soft|Pop,Mystery|Superhero|Action|Horror
+154,Divya Chopra,Female,26,Guwahati,Jain,Commerce,Dark,6.0,51,Music|Historical,1,Always online,Absurd,5,Confront Directly,No,Pop|Hip-Hop|Indie|Classical,Crime Thriller|Action|Animation
+155,Meera Malhotra,Female,28,Ahmedabad,Hindu,Engineering,Fair,6.1,98,Cricket|Anime|Movies|Technology|Historical,3,Fast Responder,Observational,3,Avoid,No,Romantic|Rap,Adventure|Action
+156,Esha Bose,Female,31,Hyderabad,Hindu,Engineering,Fair,6.0,87,Reading|Dancing|Cycling,5,Depends on mood,Witty,3,Avoid,Yes,Classical|Country,Horror|Adventure|Drama
+157,Jyoti Rao,Female,21,Chennai,Buddhist,Engineering,Wheatish,5.0,82,Technology|Cycling|Fitness|Painting|Dancing,5,Asynchronous,Dry,4,Talk It Out,Yes,Jazz|Devotional|Romantic,Mystery|Sci-Fi|Action
+158,Kunal Chopra,Male,34,Guwahati,Hindu,Management,Wheatish,5.5,87,Cricket|Fashion|Sci-Fi|Gaming|Fitness,5,Always online,Observational,2,CoolDown First,No,Pop|Hip-Hop|Rock,Animation|Comedy
+159,Hina Tiwari,Female,20,Surat,Sikh,Design,Dark,5.0,76,Reading|Historical|Yoga|Gaming|Technology,4,Always online,Sarcastic,5,Write It Out,Yes,R&B|Folk,Mystery|Horror|Animation|Biographical
+160,Shubham Chatterjee,Male,29,Mumbai,Muslim,Architecture,Brown,5.6,84,Dancing|Cycling|Historical|Fashion|Travel,1,Depends on mood,Dark,3,Write It Out,No,Romantic|Devotional|Soft|Jazz,Adventure|Historical
+161,Divya Pandey,Female,37,Pune,Muslim,Medicine,Dark,5.2,97,Reading|Historical|Gardening,1,Late replier,Witty,4,Talk It Out,Yes,Devotional|EDM|Indie,Animation|Drama
+162,Preeti Pillai,Female,40,Bhubaneswar,Muslim,Commerce,Fair,5.4,83,Movies|Painting|Gardening|Travel,3,Always online,Dark,3,Talk It Out,Yes,Classical|Folk,Superhero|Historical|Animation|Horror
+163,Sanika Menon,Female,24,Pune,Jain,Science,Brown,6.1,53,Movies|Fashion|Reading,1,Depends on mood,Observational,5,Write It Out,No,Indie|Rap|EDM|Rock,Biographical|Action|Animation
+164,Arjun Banerjee,Male,22,Mumbai,Buddhist,Engineering,Wheatish,5.2,95,Music|Photography|Cricket,1,Depends on mood,Absurd,5,CoolDown First,No,Romantic|Folk|Bollywood,Animation|Adventure|Comedy|Historical
+165,Sakshi Bhatia,Female,43,Lucknow,Buddhist,Engineering,Dark,5.4,95,Fashion|Sci-Fi|Gaming|Photography,2,Late replier,Observational,2,Avoid,Yes,Pop|Rock|Jazz|Soft,Romance|Crime Thriller|Adventure|Historical
+166,Vishal Singh,Male,31,Jaipur,Jain,Science,Wheatish,5.1,99,Gaming|Reading|Cycling|Cricket,1,Fast Responder,Dark,5,CoolDown First,No,R&B|Folk|EDM,Romance|Biographical|Historical
+167,Qudsia Mishra,Female,23,Kochi,Hindu,Pharmacy,Wheatish,5.4,79,Anime|Dancing|Travel|Cooking|Reading,3,Depends on mood,Self-deprecating,2,Write It Out,No,Rap|R&B|Bollywood|Devotional,Mystery|Sci-Fi
+168,Sakshi Walia,Female,37,Ahmedabad,Hindu,Law,Dark,6.1,52,Photography|Fashion|Music|Gaming|Dancing,5,Late replier,Observational,4,CoolDown First,No,Pop|Hip-Hop|EDM|Romantic,Crime Thriller|Biographical
+169,Siddharth Menon,Male,39,Pune,Buddhist,Management,Fair,5.2,98,Anime|Cricket|Gaming|Cycling|Reading,1,Asynchronous,Witty,1,Confront Directly,No,Romantic|Folk|Pop|Rock,Drama|Documentary|Mystery
+170,Komal Bose,Female,18,Indore,Buddhist,Medicine,Fair,5.7,84,Technology|Sci-Fi,1,Depends on mood,Witty,3,Avoid,Yes,R&B|Jazz|Classical,Adventure|Mystery|Action
+171,Simran Dhawan,Female,25,Chennai,Buddhist,Management,Brown,6.1,54,Dancing|Gaming|Fashion|Cricket,1,Asynchronous,Sarcastic,5,Write It Out,No,EDM|Romantic|Rock|Pop,Historical|Superhero|Sci-Fi|Comedy
+172,Preeti Reddy,Female,23,Kolkata,Muslim,Design,Brown,5.2,56,Fashion|Cycling,5,Asynchronous,Self-deprecating,1,Avoid,Yes,Indie|Folk,Sci-Fi|Superhero|Crime Thriller
+173,Aman Saxena,Male,37,Bangalore,Muslim,Law,Dark,5.5,84,Technology|Cricket|Dancing|Reading,4,Fast Responder,Sarcastic,3,Confront Directly,Yes,Indie|Bollywood|Classical|Rock,Crime Thriller|Mystery|Historical
+174,Natasha Kapoor,Female,32,Bhopal,Christian,Architecture,Fair,5.1,83,Photography|Cricket,5,Fast Responder,Self-deprecating,1,CoolDown First,Yes,Bollywood|Devotional|Folk|R&B,Biographical|Fantasy|Comedy
+175,Himanshu Pandey,Male,35,Patna,Sikh,Commerce,Brown,5.4,94,Cricket|Cycling|Movies|Fashion,1,Always online,Dark,5,CoolDown First,Yes,Bollywood|Soft|R&B|EDM,Documentary|Crime Thriller
+176,Shivam Luthra,Male,39,Chennai,Buddhist,Architecture,Brown,5.0,93,Travel|Anime|Photography|Dancing|Astronomy,1,Fast Responder,Dark,4,Talk It Out,No,Devotional|Bollywood,Romance|Historical|Animation
+177,Aditi Sethi,Female,35,Bhubaneswar,Muslim,Management,Dark,5.4,86,Movies|Photography,4,Fast Responder,Pun-lover,3,Avoid,No,Country|Folk|Devotional,Superhero|Crime Thriller|Documentary|Adventure
+178,Siddharth Bhatia,Male,38,Jaipur,Muslim,Commerce,Wheatish,5.1,83,Travel|Gardening,3,Asynchronous,Observational,4,Talk It Out,Yes,Soft|Bollywood|Classical|Devotional,Action|Crime Thriller
+179,Rahul Bhatia,Male,19,Bhubaneswar,Muslim,Engineering,Wheatish,5.2,56,Astronomy|Technology|Gaming|Music|Anime,2,Always online,Observational,4,Confront Directly,Yes,Folk|Soft|R&B,Adventure|Biographical|Crime Thriller|Fantasy
+180,Simran Chatterjee,Female,32,Guwahati,Jain,Medicine,Wheatish,5.4,53,Gaming|Cooking,5,Late replier,Pun-lover,2,Write It Out,Yes,Jazz|Folk,Action|Biographical|Animation|Adventure
+181,Karan Malhotra,Male,39,Chennai,Jain,Pharmacy,Fair,6.1,94,Movies|Gardening|Dancing|Sci-Fi|Technology,2,Always online,Pun-lover,3,Write It Out,Yes,Soft|Rock|Jazz,Superhero|Adventure
+182,Sandeep Tandon,Male,35,Nagpur,Christian,Arts,Fair,5.8,95,Technology|Movies,1,Late replier,Sarcastic,4,Confront Directly,No,Hip-Hop|Romantic|Soft,Mystery|Fantasy|Horror
+183,Radhika Sen,Female,36,Bhopal,Jain,Science,Dark,5.9,71,Fitness|Dancing|Fashion|Yoga|Photography,3,Late replier,Dark,4,Confront Directly,Yes,Pop|Jazz|R&B|Indie,Romance|Comedy
+184,Bhavna Khanna,Female,37,Mumbai,Muslim,Management,Fair,5.9,97,Yoga|Gardening|Anime,1,Depends on mood,Absurd,3,CoolDown First,Yes,Classical|Country|Folk|Bollywood,Horror|Historical|Fantasy|Action
+185,Kabir Sinha,Male,18,Pune,Buddhist,Pharmacy,Brown,5.2,95,Astronomy|Fitness|Sci-Fi,3,Fast Responder,Sarcastic,2,CoolDown First,No,Hip-Hop|Bollywood|Classical,Fantasy|Comedy|Animation
+186,Siddharth Joshi,Male,35,Lucknow,Buddhist,Pharmacy,Brown,5.4,97,Travel|Cooking|Cycling|Painting,5,Asynchronous,Self-deprecating,2,Talk It Out,Yes,Romantic|EDM|Rock|Hip-Hop,Biographical|Animation
+187,Radhika Luthra,Female,26,Surat,Sikh,Design,Dark,5.9,93,Cycling|Astronomy|Gaming|Yoga,1,Depends on mood,Witty,4,Confront Directly,Yes,Classical|Hip-Hop|EDM,Action|Historical|Horror|Comedy
+188,Kavya Mukherjee,Female,39,Chandigarh,Hindu,Pharmacy,Wheatish,5.5,67,Technology|Photography|Fitness,2,Always online,Absurd,2,Confront Directly,No,Pop|Country,Adventure|Fantasy
+189,Anjali Patel,Female,21,Bangalore,Buddhist,Architecture,Fair,5.9,79,Yoga|Dancing,5,Depends on mood,Observational,5,Avoid,No,R&B|EDM,Drama|Comedy|Biographical
+190,Rohan Chopra,Male,43,Nagpur,Sikh,Pharmacy,Fair,5.6,70,Cycling|Historical|Movies,4,Depends on mood,Sarcastic,1,Confront Directly,No,Romantic|Hip-Hop|Rap|Folk,Crime Thriller|Animation|Horror
+191,Rajesh Malhotra,Male,37,Chandigarh,Christian,Commerce,Dark,5.5,71,Dancing|Painting|Photography|Cycling,2,Late replier,Dry,5,Confront Directly,Yes,Rock|R&B|Pop|EDM,Adventure|Drama|Comedy
+192,Akash Malhotra,Male,43,Delhi,Muslim,Management,Dark,5.1,99,Yoga|Music|Photography|Sci-Fi,4,Asynchronous,Dry,1,Confront Directly,No,Rap|Bollywood|Romantic,Historical|Sci-Fi|Horror
+193,Esha Khanna,Female,35,Jaipur,Christian,Engineering,Dark,5.1,100,Technology|Astronomy|Fashion,2,Depends on mood,Dark,3,Write It Out,No,Jazz|Romantic|Classical|Folk,Documentary|Mystery|Crime Thriller
+194,Kunal Roy,Male,38,Guwahati,Jain,Management,Fair,5.0,66,Reading|Astronomy|Music,3,Late replier,Pun-lover,3,Talk It Out,No,Folk|EDM|Jazz|Classical,Crime Thriller|Adventure
+195,Rahul Tiwari,Male,39,Jaipur,Buddhist,Medicine,Wheatish,5.1,51,Anime|Yoga,5,Asynchronous,Sarcastic,4,Write It Out,Yes,Rock|Folk,Romance|Mystery
+196,Ritika Mishra,Female,25,Lucknow,Sikh,Commerce,Wheatish,5.6,55,Sci-Fi|Dancing,3,Always online,Observational,5,Avoid,No,Indie|EDM,Fantasy|Superhero
+197,Tanya Sen,Female,34,Patna,Christian,Law,Dark,5.6,96,Cycling|Music,3,Always online,Self-deprecating,2,Avoid,Yes,EDM|Rap,Sci-Fi|Horror
+198,Radhika Sharma,Female,40,Coimbatore,Sikh,Science,Fair,5.9,96,Astronomy|Travel|Gaming|Dancing,2,Always online,Pun-lover,4,Confront Directly,Yes,Indie|Bollywood|Classical|R&B,Horror|Romance
+199,Sakshi Chopra,Female,42,Guwahati,Buddhist,Science,Brown,5.7,79,Gardening|Cooking|Anime|Fitness,2,Depends on mood,Witty,4,Write It Out,No,Indie|Folk|Jazz,Sci-Fi|Action
+200,Rohan Dhawan,Male,18,Kolkata,Hindu,Science,Brown,5.1,73,Travel|Anime,2,Asynchronous,Observational,2,Avoid,No,R&B|Country|Jazz,Documentary|Historical|Biographical
+201,Kunal Joshi,Male,44,Chennai,Hindu,Science,Dark,5.0,75,Cooking|Photography|Painting,1,Asynchronous,Absurd,4,Talk It Out,Yes,Devotional|Pop|Jazz|Indie,Animation|Mystery
+202,Dev Banerjee,Male,39,Lucknow,Christian,Commerce,Fair,5.9,80,Photography|Yoga,3,Fast Responder,Dark,1,Confront Directly,Yes,Bollywood|Classical,Action|Crime Thriller|Biographical
+203,Uma Mehta,Female,30,Ahmedabad,Hindu,Engineering,Dark,5.8,54,Anime|Travel|Fitness|Yoga,1,Late replier,Dark,1,CoolDown First,No,Soft|Indie|EDM|Romantic,Documentary|Comedy
+204,Sanika Das,Female,43,Surat,Buddhist,Arts,Fair,5.8,67,Photography|Sci-Fi|Yoga,4,Late replier,Self-deprecating,5,Talk It Out,Yes,Soft|EDM|Hip-Hop|R&B,Documentary|Horror|Fantasy|Animation
+205,Siddharth Chopra,Male,22,Surat,Christian,Science,Brown,5.5,94,Fitness|Gaming|Dancing|Travel|Reading,1,Late replier,Pun-lover,2,Write It Out,No,Soft|Folk|Rock|Hip-Hop,Mystery|Sci-Fi|Romance
+206,Prateek Kumar,Male,19,Chennai,Muslim,Engineering,Wheatish,5.0,57,Sci-Fi|Technology,4,Always online,Self-deprecating,1,Avoid,Yes,Indie|Romantic|Devotional|Pop,Documentary|Adventure|Romance|Superhero
+207,Mohit Khanna,Male,41,Nagpur,Christian,Engineering,Brown,5.6,91,Music|Anime,2,Late replier,Witty,1,Confront Directly,No,Pop|EDM,Comedy|Fantasy|Mystery|Crime Thriller
+208,Divya Luthra,Female,29,Surat,Buddhist,Management,Fair,5.1,56,Movies|Reading|Fitness|Cycling|Dancing,3,Late replier,Dark,3,Talk It Out,No,Hip-Hop|Folk|Pop|Rap,Comedy|Drama|Biographical|Animation
+209,Esha Sinha,Female,32,Indore,Hindu,Engineering,Brown,5.7,78,Music|Gaming|Astronomy,2,Fast Responder,Dark,1,Avoid,Yes,Devotional|Jazz,Crime Thriller|Superhero|Horror
+210,Uma Tiwari,Female,25,Jaipur,Christian,Medicine,Dark,5.6,58,Reading|Yoga,2,Always online,Witty,5,Avoid,Yes,R&B|Folk|Classical|Romantic,Superhero|Biographical
+211,Deepika Sen,Female,31,Hyderabad,Muslim,Design,Fair,5.7,85,Sci-Fi|Music|Movies|Astronomy|Reading,5,Late replier,Dry,3,Write It Out,Yes,Devotional|Bollywood,Drama|Documentary|Biographical|Fantasy
+212,Sachin Sen,Male,27,Indore,Muslim,Commerce,Brown,5.0,81,Fashion|Painting,3,Asynchronous,Pun-lover,5,Talk It Out,Yes,Jazz|EDM,Documentary|Drama
+213,Himanshu Walia,Male,41,Kochi,Muslim,Arts,Fair,5.2,72,Technology|Anime|Historical|Gardening,4,Depends on mood,Dark,2,Avoid,No,Bollywood|Devotional|R&B|Rock,Sci-Fi|Fantasy
+214,Zara Reddy,Female,32,Mumbai,Muslim,Arts,Brown,5.1,91,Historical|Sci-Fi,2,Late replier,Dry,3,CoolDown First,No,R&B|Romantic|Rock|Jazz,Action|Sci-Fi|Comedy
+215,Gaurav Dhawan,Male,34,Jaipur,Jain,Architecture,Wheatish,5.8,87,Painting|Technology,5,Asynchronous,Self-deprecating,2,CoolDown First,No,R&B|Indie,Horror|Action|Documentary|Mystery
+216,Siddharth Banerjee,Male,39,Jaipur,Buddhist,Law,Fair,4.9,100,Travel|Painting|Movies|Historical|Reading,4,Late replier,Witty,2,Confront Directly,No,Country|Indie|Devotional|R&B,Superhero|Animation
+217,Bhavna Ahuja,Female,30,Kolkata,Hindu,Law,Brown,5.4,64,Movies|Photography|Sci-Fi,3,Always online,Sarcastic,5,Avoid,Yes,Hip-Hop|Classical,Crime Thriller|Romance|Historical|Drama
+218,Yash Tiwari,Male,36,Chennai,Sikh,Science,Brown,5.5,53,Cricket|Technology|Fashion,2,Fast Responder,Self-deprecating,5,Confront Directly,No,Bollywood|Folk,Sci-Fi|Romance
+219,Suresh Bose,Male,44,Chennai,Buddhist,Engineering,Brown,6.0,71,Music|Cycling|Photography|Cricket|Cooking,1,Fast Responder,Dry,1,Write It Out,No,Folk|Country|Pop|Rap,Comedy|Mystery
+220,Harsh Joshi,Male,40,Coimbatore,Muslim,Pharmacy,Dark,5.8,68,Painting|Yoga|Technology,2,Fast Responder,Absurd,2,CoolDown First,No,Country|Rock,Comedy|Historical|Mystery
+221,Gaurav Kumar,Male,23,Surat,Jain,Architecture,Brown,6.0,60,Painting|Sci-Fi|Astronomy|Reading|Fashion,5,Late replier,Sarcastic,5,CoolDown First,No,Rap|Devotional|Pop,Animation|Drama|Historical|Action
+222,Qudsia Gupta,Female,24,Lucknow,Sikh,Management,Brown,5.9,63,Fitness|Gardening|Music|Sci-Fi|Cricket,4,Always online,Witty,5,CoolDown First,Yes,Country|Indie|EDM|Soft,Drama|Sci-Fi|Documentary
+223,Suresh Kapoor,Male,36,Pune,Sikh,Medicine,Brown,5.3,86,Historical|Anime|Astronomy,4,Depends on mood,Witty,5,Talk It Out,Yes,EDM|Classical|Devotional,Superhero|Sci-Fi
+224,Deepak Reddy,Male,23,Mumbai,Sikh,Science,Brown,5.8,73,Fitness|Historical|Cricket|Cooking,1,Late replier,Self-deprecating,1,Talk It Out,No,EDM|R&B|Devotional,Superhero|Documentary|Comedy|Biographical
+225,Monika Roy,Female,32,Bangalore,Jain,Design,Fair,5.2,80,Astronomy|Fashion|Cooking|Sci-Fi,2,Fast Responder,Sarcastic,3,CoolDown First,Yes,Bollywood|Folk,Horror|Sci-Fi|Romance|Action
+226,Yash Pillai,Male,23,Lucknow,Jain,Design,Wheatish,6.2,92,Sci-Fi|Anime|Music|Reading,3,Always online,Witty,4,Write It Out,Yes,Jazz|Soft|Romantic,Adventure|Horror|Sci-Fi|Animation
+227,Qudsia Menon,Female,40,Pune,Jain,Engineering,Fair,5.6,85,Yoga|Music,4,Late replier,Dark,3,Write It Out,No,Folk|Country,Animation|Historical|Mystery
+228,Ojaswi Pillai,Female,37,Ahmedabad,Buddhist,Science,Wheatish,4.9,46,Historical|Cooking|Gardening|Fashion|Sci-Fi,3,Depends on mood,Absurd,1,Confront Directly,No,R&B|Romantic|Rock,Animation|Superhero|Sci-Fi
+229,Nikhil Chatterjee,Male,28,Indore,Buddhist,Design,Fair,6.0,57,Reading|Yoga|Technology|Sci-Fi,2,Always online,Dry,4,Write It Out,No,R&B|Rap|Classical,Action|Adventure|Animation|Horror
+230,Sanika Dhawan,Female,18,Pune,Jain,Law,Brown,5.0,54,Gaming|Reading|Painting|Fitness,5,Late replier,Pun-lover,2,Write It Out,Yes,Indie|Rap|Hip-Hop,Action|Horror|Drama|Romance
+231,Sakshi Ghosh,Female,32,Lucknow,Muslim,Pharmacy,Brown,5.1,68,Cooking|Anime,4,Late replier,Sarcastic,4,Write It Out,Yes,Hip-Hop|Jazz,Adventure|Animation|Horror|Sci-Fi
+232,Aman Chopra,Male,39,Chennai,Muslim,Engineering,Dark,5.4,100,Gaming|Music,1,Late replier,Witty,3,Talk It Out,Yes,EDM|R&B,Historical|Horror|Action|Fantasy
+233,Meera Bose,Female,24,Pune,Christian,Science,Brown,5.9,87,Photography|Cricket,2,Depends on mood,Witty,1,Write It Out,Yes,EDM|Hip-Hop,Sci-Fi|Horror|Crime Thriller|Historical
+234,Tanya Tiwari,Female,23,Bangalore,Christian,Design,Brown,5.6,48,Gaming|Yoga|Sci-Fi,1,Always online,Sarcastic,1,Talk It Out,No,Indie|Folk,Mystery|Adventure|Historical|Biographical
+235,Zara Das,Female,27,Chandigarh,Muslim,Pharmacy,Fair,6.2,93,Technology|Cricket|Anime|Cycling|Historical,4,Depends on mood,Observational,4,Confront Directly,Yes,Rap|Folk,Superhero|Sci-Fi|Drama
+236,Kunal Bose,Male,32,Coimbatore,Hindu,Medicine,Dark,5.0,75,Fitness|Music|Dancing|Cricket|Historical,4,Asynchronous,Dark,5,CoolDown First,No,Jazz|Classical|Folk|Rap,Fantasy|Comedy
+237,Dev Banerjee,Male,20,Chandigarh,Muslim,Design,Dark,5.9,72,Fashion|Travel|Fitness|Anime,5,Always online,Witty,5,Write It Out,No,EDM|Romantic|Jazz,Horror|Drama
+238,Kartik Patel,Male,39,Guwahati,Sikh,Law,Dark,5.7,48,Cooking|Cricket,5,Asynchronous,Dry,2,Talk It Out,No,Folk|Country|Jazz,Comedy|Mystery
+239,Ritika Luthra,Female,43,Lucknow,Sikh,Law,Fair,5.7,84,Cricket|Music|Sci-Fi|Dancing|Fashion,1,Late replier,Dark,1,Avoid,Yes,Classical|Indie,Drama|Mystery|Sci-Fi|Historical
+240,Hina Banerjee,Female,31,Patna,Muslim,Commerce,Dark,5.1,80,Dancing|Gardening|Cricket|Music|Fashion,2,Asynchronous,Witty,1,Confront Directly,No,Classical|Soft|Romantic|Rap,Biographical|Drama|Documentary|Historical
+241,Zara Pillai,Female,32,Kochi,Sikh,Pharmacy,Dark,5.4,59,Gardening|Gaming|Yoga,2,Late replier,Self-deprecating,4,Write It Out,No,Devotional|Folk,Historical|Sci-Fi|Romance
+242,Kavya Reddy,Female,41,Kochi,Christian,Architecture,Fair,5.6,84,Travel|Yoga,1,Late replier,Self-deprecating,5,CoolDown First,No,R&B|Devotional|Jazz|Country,Superhero|Documentary|Fantasy|Historical
+243,Jyoti Das,Female,43,Lucknow,Christian,Commerce,Fair,5.8,83,Technology|Photography|Sci-Fi|Yoga,5,Fast Responder,Sarcastic,3,Write It Out,Yes,Jazz|Romantic|Soft,Romance|Adventure|Biographical|Horror
+244,Shreya Walia,Female,26,Jaipur,Christian,Engineering,Fair,5.7,82,Cycling|Dancing|Fitness,3,Fast Responder,Observational,2,Write It Out,Yes,Romantic|Soft|Folk,Adventure|Documentary
+245,Garima Tiwari,Female,39,Surat,Buddhist,Commerce,Wheatish,5.7,98,Sci-Fi|Photography|Historical|Astronomy,2,Always online,Pun-lover,4,Avoid,No,R&B|EDM|Pop|Classical,Historical|Drama|Documentary|Horror
+246,Prateek Sen,Male,18,Lucknow,Sikh,Management,Brown,6.2,88,Historical|Fashion,3,Always online,Self-deprecating,3,Avoid,No,Rock|Bollywood,Drama|Documentary|Biographical|Mystery
+247,Ayaan Iyer,Male,34,Chandigarh,Buddhist,Commerce,Brown,5.6,88,Anime|Gaming,4,Asynchronous,Witty,4,Avoid,Yes,Rock|Country|Pop|Devotional,Fantasy|Romance
+248,Kartik Menon,Male,37,Hyderabad,Buddhist,Medicine,Fair,6.0,53,Technology|Fitness|Historical|Astronomy|Photography,3,Always online,Witty,4,Avoid,No,Country|Bollywood|R&B|Hip-Hop,Crime Thriller|Biographical|Romance
+249,Riya Banerjee,Female,30,Chandigarh,Hindu,Science,Brown,5.1,49,Cooking|Painting|Fitness|Yoga|Historical,2,Late replier,Pun-lover,2,Write It Out,Yes,Indie|Rock|Romantic,Romance|Superhero
+250,Lavanya Verma,Female,33,Chennai,Buddhist,Engineering,Fair,5.8,62,Reading|Painting|Gaming,5,Always online,Observational,4,Talk It Out,Yes,Pop|Devotional|Classical|Indie,Romance|Fantasy|Animation
+251,Bhavna Agarwal,Female,30,Mumbai,Buddhist,Medicine,Brown,5.6,66,Cycling|Music,2,Fast Responder,Sarcastic,4,Confront Directly,No,Classical|Romantic|Bollywood|Indie,Documentary|Romance|Mystery
+252,Ishita Nair,Female,19,Pune,Hindu,Design,Wheatish,5.5,49,Yoga|Fashion|Cycling|Gaming,1,Depends on mood,Sarcastic,3,CoolDown First,No,Pop|R&B,Mystery|Animation|Documentary|Superhero
+253,Ayaan Mishra,Male,20,Mumbai,Buddhist,Commerce,Dark,5.7,75,Travel|Cricket,1,Fast Responder,Sarcastic,3,CoolDown First,No,Soft|Rap|Folk|Romantic,Romance|Documentary
+254,Siddharth Iyer,Male,31,Chandigarh,Buddhist,Management,Brown,5.1,88,Reading|Cooking|Sci-Fi,5,Fast Responder,Dark,1,CoolDown First,No,R&B|Classical,Historical|Sci-Fi
+255,Amit Tiwari,Male,36,Mumbai,Muslim,Medicine,Dark,5.9,46,Anime|Gaming|Technology|Fitness|Astronomy,5,Depends on mood,Pun-lover,4,Confront Directly,Yes,Bollywood|Rock,Documentary|Drama|Comedy|Crime Thriller
+256,Kartik Pillai,Male,40,Coimbatore,Jain,Medicine,Brown,5.4,45,Cooking|Historical|Movies,1,Late replier,Dark,5,Write It Out,Yes,R&B|Bollywood|Rap,Horror|Action
+257,Nikhil Reddy,Male,39,Coimbatore,Sikh,Commerce,Wheatish,5.8,47,Dancing|Music,2,Always online,Self-deprecating,3,Write It Out,No,Romantic|Indie,Superhero|Animation
+258,Deepak Verma,Male,33,Kochi,Hindu,Medicine,Wheatish,5.8,82,Gardening|Cooking|Reading|Travel,1,Depends on mood,Absurd,1,Confront Directly,No,Classical|Pop,Documentary|Fantasy
+259,Riya Sen,Female,22,Pune,Jain,Architecture,Wheatish,5.4,53,Cooking|Dancing|Photography|Astronomy|Reading,2,Asynchronous,Sarcastic,3,Confront Directly,Yes,Jazz|Classical|Soft,Comedy|Horror|Fantasy
+260,Ishan Rao,Male,36,Patna,Muslim,Medicine,Dark,6.0,76,Technology|Yoga|Cycling,3,Asynchronous,Pun-lover,2,Confront Directly,No,Folk|Pop|Country,Superhero|Fantasy
+261,Yash Singh,Male,19,Coimbatore,Buddhist,Pharmacy,Fair,5.5,70,Historical|Cycling|Yoga|Travel|Anime,5,Asynchronous,Pun-lover,2,Confront Directly,No,Pop|Bollywood|Romantic,Documentary|Mystery
+262,Simran Kapoor,Female,45,Bhubaneswar,Buddhist,Design,Fair,6.2,74,Painting|Fitness|Dancing,4,Asynchronous,Witty,4,Avoid,Yes,Classical|R&B|Rock,Fantasy|Animation|Superhero|Comedy
+263,Ishan Chatterjee,Male,41,Mumbai,Jain,Law,Fair,5.0,68,Astronomy|Sci-Fi|Dancing|Fashion|Fitness,5,Asynchronous,Absurd,2,Avoid,Yes,Romantic|Bollywood|Jazz|Indie,Adventure|Historical|Comedy|Superhero
+264,Pranav Das,Male,26,Kochi,Buddhist,Management,Brown,5.0,68,Cycling|Yoga|Movies|Fashion,1,Always online,Self-deprecating,4,Write It Out,No,Indie|R&B|Romantic|Pop,Romance|Superhero|Drama
+265,Sandeep Kumar,Male,21,Kolkata,Christian,Medicine,Wheatish,5.5,100,Movies|Gaming|Music,4,Late replier,Dry,4,Avoid,No,Indie|Bollywood|Devotional,Comedy|Romance|Action
+266,Prateek Chatterjee,Male,31,Bhubaneswar,Christian,Law,Dark,5.7,89,Cycling|Music|Cricket|Technology|Fitness,3,Fast Responder,Observational,3,Avoid,Yes,Hip-Hop|Rock,Crime Thriller|Fantasy|Superhero
+267,Nandini Pillai,Female,44,Chennai,Muslim,Arts,Fair,5.0,65,Cycling|Photography|Dancing,2,Fast Responder,Sarcastic,3,Avoid,Yes,Jazz|EDM|Soft,Horror|Romance|Action|Drama
+268,Anjali Kapoor,Female,28,Chennai,Hindu,Pharmacy,Brown,5.7,63,Music|Technology|Cricket|Cycling|Reading,1,Always online,Sarcastic,2,Write It Out,Yes,Devotional|Classical|Folk,Documentary|Sci-Fi
+269,Pranav Gupta,Male,37,Pune,Jain,Pharmacy,Wheatish,5.9,94,Cooking|Gaming|Anime|Cycling,1,Late replier,Pun-lover,2,Talk It Out,No,Folk|EDM|Devotional|Bollywood,Drama|Crime Thriller|Historical
+270,Esha Banerjee,Female,29,Delhi,Christian,Law,Brown,5.3,73,Cooking|Cycling,4,Always online,Self-deprecating,2,Talk It Out,No,Rap|Folk,Romance|Crime Thriller|Comedy|Horror
+271,Qudsia Chatterjee,Female,20,Bhubaneswar,Sikh,Medicine,Fair,5.4,62,Fitness|Fashion|Cycling|Cricket|Cooking,2,Always online,Self-deprecating,5,Talk It Out,Yes,Rap|Folk|Rock,Animation|Historical|Documentary
+272,Arjun Sharma,Male,22,Jaipur,Christian,Architecture,Fair,5.7,63,Fitness|Yoga|Travel|Gaming|Historical,3,Always online,Witty,5,Avoid,No,Classical|Rap|Rock|Bollywood,Documentary|Historical|Romance|Sci-Fi
+273,Abhishek Rao,Male,36,Mumbai,Muslim,Law,Dark,6.0,53,Fitness|Sci-Fi|Photography|Dancing,4,Depends on mood,Sarcastic,3,Avoid,Yes,Pop|R&B|Bollywood|Soft,Fantasy|Biographical
+274,Neeraj Bose,Male,45,Chandigarh,Buddhist,Science,Brown,5.8,89,Historical|Fashion|Dancing|Cricket,1,Fast Responder,Self-deprecating,3,Talk It Out,No,Country|Soft|Romantic,Crime Thriller|Animation
+275,Manish Khanna,Male,37,Kochi,Jain,Pharmacy,Fair,5.4,49,Cricket|Gaming,4,Depends on mood,Self-deprecating,3,Confront Directly,No,EDM|R&B|Hip-Hop|Soft,Horror|Action|Historical|Romance
+276,Rahul Reddy,Male,40,Ahmedabad,Christian,Commerce,Wheatish,5.1,50,Historical|Anime|Gaming|Yoga|Gardening,1,Fast Responder,Witty,1,Write It Out,Yes,Romantic|Rock|Devotional,Horror|Mystery
+277,Aman Mehta,Male,37,Pune,Jain,Arts,Wheatish,5.8,46,Cricket|Photography,5,Depends on mood,Dark,2,Write It Out,Yes,Folk|Romantic|Rap|Country,Animation|Comedy
+278,Sandeep Rao,Male,42,Patna,Hindu,Medicine,Wheatish,6.1,99,Dancing|Technology|Fitness|Cycling|Historical,2,Depends on mood,Pun-lover,4,Confront Directly,Yes,Romantic|R&B|Hip-Hop,Documentary|Romance
+279,Kabir Ghosh,Male,40,Lucknow,Jain,Engineering,Fair,5.3,52,Music|Cycling|Astronomy|Technology|Travel,5,Always online,Self-deprecating,4,Confront Directly,Yes,Bollywood|Hip-Hop|Soft,Mystery|Documentary
+280,Tarun Sinha,Male,34,Bangalore,Hindu,Commerce,Dark,5.4,82,Fitness|Anime,3,Fast Responder,Dark,2,Write It Out,No,Pop|Rap,Historical|Documentary|Horror
+281,Hina Das,Female,33,Guwahati,Sikh,Architecture,Brown,5.1,74,Historical|Photography,4,Always online,Absurd,2,CoolDown First,Yes,Devotional|Rap|Romantic|Jazz,Action|Crime Thriller|Drama|Fantasy
+282,Anjali Agarwal,Female,37,Guwahati,Hindu,Medicine,Dark,5.9,57,Yoga|Astronomy|Movies|Photography,5,Depends on mood,Sarcastic,1,Talk It Out,Yes,Jazz|Hip-Hop|Classical,Documentary|Action|Adventure
+283,Himanshu Agarwal,Male,40,Kolkata,Sikh,Management,Wheatish,5.3,69,Historical|Technology|Yoga|Fashion|Movies,5,Fast Responder,Sarcastic,4,Avoid,No,Classical|Folk|Bollywood|Hip-Hop,Sci-Fi|Action|Adventure
+284,Rahul Ghosh,Male,29,Bhubaneswar,Hindu,Law,Dark,5.0,67,Gardening|Dancing|Sci-Fi|Travel,2,Fast Responder,Self-deprecating,5,CoolDown First,Yes,Romantic|Hip-Hop|Soft,Animation|Sci-Fi
+285,Shubham Sen,Male,36,Kochi,Sikh,Science,Fair,5.8,82,Reading|Painting,5,Always online,Dark,5,CoolDown First,No,Indie|Bollywood,Sci-Fi|Documentary
+286,Simran Walia,Female,27,Bhopal,Sikh,Arts,Dark,5.7,95,Fashion|Cooking,3,Depends on mood,Sarcastic,3,Write It Out,No,Folk|Indie,Historical|Adventure
+287,Ayaan Chatterjee,Male,26,Bangalore,Jain,Pharmacy,Dark,5.5,67,Music|Movies,3,Always online,Dark,2,Talk It Out,No,Folk|EDM|Jazz,Biographical|Animation|Crime Thriller|Action
+288,Shivam Ahuja,Male,24,Surat,Christian,Pharmacy,Dark,6.1,91,Movies|Cooking,3,Always online,Dry,2,Confront Directly,No,Classical|Hip-Hop|Romantic,Comedy|Adventure|Drama|Horror
+289,Simran Pandey,Female,39,Guwahati,Muslim,Management,Wheatish,5.0,57,Travel|Music,4,Always online,Pun-lover,4,CoolDown First,Yes,Rock|Soft,Horror|Biographical
+290,Sanika Pillai,Female,38,Mumbai,Buddhist,Architecture,Fair,5.0,50,Astronomy|Music|Anime|Gardening,3,Asynchronous,Pun-lover,2,Confront Directly,Yes,Indie|EDM|Romantic|Rap,Adventure|Fantasy|Biographical|Animation
+291,Ojaswi Joshi,Female,25,Guwahati,Hindu,Law,Brown,6.0,92,Travel|Gardening|Cooking|Cricket|Historical,2,Fast Responder,Self-deprecating,4,Talk It Out,No,Devotional|Jazz|EDM|Hip-Hop,Romance|Sci-Fi|Animation|Drama
+292,Sakshi Chaudhary,Female,43,Chennai,Christian,Architecture,Brown,6.0,46,Sci-Fi|Travel,3,Late replier,Pun-lover,3,Avoid,Yes,Rap|Pop|Jazz|Classical,Superhero|Drama
+293,Ritika Joshi,Female,44,Ahmedabad,Christian,Arts,Wheatish,6.1,85,Gardening|Sci-Fi|Photography|Anime,4,Always online,Pun-lover,3,Talk It Out,Yes,Indie|Rock,Romance|Sci-Fi|Drama|Fantasy
+294,Monika Verma,Female,42,Mumbai,Buddhist,Commerce,Dark,5.9,53,Painting|Cooking,3,Depends on mood,Witty,1,Confront Directly,Yes,Indie|R&B|Bollywood|Soft,Mystery|Drama|Biographical|Sci-Fi
+295,Natasha Nair,Female,26,Kolkata,Buddhist,Design,Brown,5.9,57,Gardening|Dancing,2,Always online,Pun-lover,5,Confront Directly,Yes,Country|EDM,Fantasy|Mystery|Comedy|Romance
+296,Ishita Pandey,Female,40,Kolkata,Hindu,Management,Dark,5.7,54,Dancing|Fitness,5,Asynchronous,Sarcastic,5,Talk It Out,No,Jazz|Romantic|Pop|Indie,Comedy|Adventure
+297,Pallavi Ahuja,Female,30,Chennai,Sikh,Arts,Wheatish,6.2,63,Gardening|Fitness|Astronomy,2,Asynchronous,Self-deprecating,3,Confront Directly,No,Hip-Hop|Folk,Mystery|Documentary|Romance|Action
+298,Shreya Bose,Female,40,Indore,Buddhist,Arts,Dark,5.8,92,Anime|Historical|Fashion|Sci-Fi,1,Depends on mood,Absurd,4,Avoid,Yes,Rock|EDM,Drama|Horror|Superhero|Mystery
+299,Shreya Khanna,Female,19,Bhubaneswar,Muslim,Science,Wheatish,5.6,66,Cricket|Anime|Reading|Movies|Gardening,2,Depends on mood,Witty,3,CoolDown First,Yes,Rap|Country|Rock,Sci-Fi|Drama|Horror|Biographical
+300,Qudsia Bose,Female,31,Kolkata,Christian,Architecture,Wheatish,5.6,87,Sci-Fi|Cooking|Cricket|Astronomy|Travel,2,Asynchronous,Observational,3,Confront Directly,No,Romantic|Jazz|Devotional,Sci-Fi|Historical|Animation
+301,Monika Ahuja,Female,21,Chennai,Hindu,Law,Fair,5.2,63,Fitness|Movies|Photography,5,Late replier,Absurd,5,CoolDown First,Yes,Country|Romantic|Pop,Mystery|Romance|Sci-Fi
+302,Sandeep Mehta,Male,30,Bhopal,Jain,Medicine,Brown,5.1,50,Yoga|Cycling|Photography|Gaming|Reading,1,Late replier,Observational,3,Write It Out,Yes,Rap|Devotional,Horror|Sci-Fi|Biographical|Action
+303,Himanshu Tandon,Male,30,Bangalore,Sikh,Science,Wheatish,5.2,94,Anime|Gaming|Cooking|Fitness|Painting,4,Depends on mood,Dry,1,Avoid,No,Indie|R&B|Rock,Fantasy|Crime Thriller|Sci-Fi|Mystery
+304,Mohit Bhatia,Male,24,Coimbatore,Sikh,Management,Dark,5.2,83,Anime|Gardening|Dancing|Fitness|Technology,4,Asynchronous,Sarcastic,5,Avoid,No,Pop|Bollywood|Rap|Indie,Superhero|Documentary
+305,Sandeep Kapoor,Male,31,Bangalore,Sikh,Science,Wheatish,6.2,88,Travel|Movies|Gardening|Music,5,Asynchronous,Witty,1,Write It Out,Yes,Classical|Country|Romantic|Jazz,Historical|Fantasy|Horror|Sci-Fi
+306,Uma Joshi,Female,42,Kochi,Hindu,Medicine,Dark,5.1,56,Sci-Fi|Anime|Gardening|Music|Reading,5,Always online,Observational,5,Avoid,No,Pop|Soft,Historical|Fantasy
+307,Divya Sen,Female,35,Delhi,Hindu,Management,Fair,4.9,86,Cycling|Painting|Yoga|Music|Dancing,4,Depends on mood,Witty,2,Confront Directly,Yes,Romantic|Rap,Historical|Comedy
+308,Gaurav Malhotra,Male,38,Chennai,Buddhist,Arts,Dark,6.0,99,Anime|Music|Cycling,2,Always online,Pun-lover,1,CoolDown First,Yes,Indie|Country,Documentary|Superhero|Action
+309,Uma Tiwari,Female,24,Lucknow,Jain,Management,Fair,5.3,51,Gardening|Yoga|Fashion|Music|Sci-Fi,4,Always online,Observational,5,Write It Out,No,Indie|Devotional,Action|Drama|Fantasy|Sci-Fi
+310,Rajesh Roy,Male,33,Hyderabad,Sikh,Design,Brown,5.5,72,Fitness|Music,2,Always online,Dark,4,Confront Directly,Yes,Country|Bollywood|Hip-Hop|Folk,Mystery|Documentary|Crime Thriller|Horror
+311,Jyoti Ghosh,Female,43,Coimbatore,Muslim,Design,Wheatish,5.3,92,Yoga|Cricket,2,Fast Responder,Dry,5,Talk It Out,Yes,Jazz|Rock|Pop,Animation|Action
+312,Harsh Pandey,Male,29,Kolkata,Muslim,Pharmacy,Fair,5.9,66,Historical|Travel|Astronomy|Technology|Yoga,3,Depends on mood,Dark,1,Write It Out,No,Rap|Indie,Fantasy|Mystery|Romance|Historical
+313,Amit Kapoor,Male,44,Hyderabad,Hindu,Design,Fair,6.0,47,Fitness|Historical,2,Depends on mood,Dry,3,Talk It Out,No,Rap|Romantic|Soft|Bollywood,Sci-Fi|Adventure|Crime Thriller
+314,Manish Sinha,Male,31,Delhi,Muslim,Architecture,Brown,5.3,55,Photography|Dancing,4,Depends on mood,Absurd,2,Write It Out,No,Soft|R&B,Drama|Superhero|Documentary
+315,Sneha Sinha,Female,22,Delhi,Buddhist,Pharmacy,Fair,5.0,65,Fitness|Gardening|Sci-Fi|Painting|Fashion,2,Late replier,Sarcastic,5,Avoid,No,Country|Bollywood|Indie,Adventure|Horror|Historical|Biographical
+316,Deepika Sharma,Female,44,Jaipur,Jain,Design,Wheatish,5.8,73,Fashion|Cycling|Dancing,4,Fast Responder,Self-deprecating,1,CoolDown First,No,Indie|Country|Rap,Animation|Superhero
+317,Meera Joshi,Female,34,Patna,Christian,Pharmacy,Brown,5.9,55,Gaming|Fashion,5,Depends on mood,Absurd,3,Talk It Out,Yes,Devotional|Rap|Hip-Hop|Rock,Animation|Sci-Fi|Romance|Action
+318,Amit Agarwal,Male,36,Delhi,Sikh,Law,Wheatish,5.9,82,Dancing|Music|Technology,5,Fast Responder,Pun-lover,5,Confront Directly,Yes,EDM|Folk|Pop,Documentary|Romance|Crime Thriller
+319,Jyoti Joshi,Female,20,Mumbai,Sikh,Commerce,Dark,5.2,49,Movies|Painting|Fashion|Astronomy,4,Depends on mood,Observational,4,Talk It Out,No,Classical|Rap|Soft|R&B,Crime Thriller|Documentary|Historical|Adventure
+320,Aayush Chopra,Male,21,Pune,Sikh,Architecture,Fair,5.9,80,Historical|Gardening|Astronomy|Fashion,3,Late replier,Self-deprecating,1,Write It Out,Yes,Hip-Hop|Rock,Horror|Superhero|Documentary
+321,Akash Reddy,Male,43,Bhubaneswar,Sikh,Engineering,Brown,6.1,58,Yoga|Gaming|Historical,5,Depends on mood,Witty,1,Talk It Out,No,Rock|Folk|Jazz|Hip-Hop,Documentary|Adventure|Historical
+322,Rahul Bhatia,Male,38,Surat,Sikh,Architecture,Wheatish,6.0,65,Astronomy|Gardening,4,Fast Responder,Pun-lover,3,Write It Out,Yes,Country|Jazz|Indie|Rock,Romance|Adventure|Crime Thriller|Historical
+323,Shivam Agarwal,Male,35,Hyderabad,Buddhist,Pharmacy,Fair,5.2,84,Technology|Movies,2,Always online,Sarcastic,1,Write It Out,Yes,Rock|R&B,Comedy|Adventure
+324,Kavya Dhawan,Female,37,Chandigarh,Sikh,Design,Fair,5.5,46,Gardening|Fitness|Astronomy|Gaming,5,Depends on mood,Pun-lover,3,CoolDown First,Yes,EDM|Soft,Crime Thriller|Superhero|Horror
+325,Akash Agarwal,Male,31,Kolkata,Hindu,Design,Brown,5.1,90,Music|Painting,1,Depends on mood,Dry,4,Avoid,No,Rap|Romantic|Devotional,Comedy|Biographical
+326,Kabir Bhatia,Male,42,Kochi,Sikh,Medicine,Brown,5.0,74,Anime|Yoga|Gaming|Gardening|Travel,1,Depends on mood,Witty,2,Write It Out,Yes,Folk|Classical|Jazz,Adventure|Mystery
+327,Akash Ghosh,Male,35,Kolkata,Muslim,Pharmacy,Dark,6.1,80,Sci-Fi|Gaming|Cycling|Music|Fitness,1,Asynchronous,Observational,3,Write It Out,No,Classical|Hip-Hop|Bollywood|Pop,Adventure|Animation|Horror|Action
+328,Neeraj Luthra,Male,20,Lucknow,Hindu,Management,Fair,6.0,91,Gardening|Cooking|Movies|Reading,3,Depends on mood,Observational,3,Confront Directly,No,Pop|Jazz|Folk,Action|Historical|Crime Thriller
+329,Kartik Malhotra,Male,18,Delhi,Buddhist,Commerce,Dark,5.6,89,Painting|Fashion|Anime|Technology|Gaming,4,Asynchronous,Dark,4,Write It Out,No,Soft|Rap|R&B,Action|Romance|Documentary|Sci-Fi
+330,Amit Sharma,Male,25,Delhi,Christian,Law,Wheatish,5.0,84,Travel|Astronomy|Yoga|Dancing,1,Depends on mood,Observational,5,Confront Directly,Yes,Rap|Bollywood,Romance|Adventure|Horror
+331,Simran Khanna,Female,24,Bhubaneswar,Buddhist,Design,Wheatish,5.0,53,Cricket|Photography,5,Fast Responder,Self-deprecating,2,CoolDown First,No,EDM|Jazz|Devotional|Classical,Mystery|Superhero|Action|Sci-Fi
+332,Jyoti Chaudhary,Female,21,Kochi,Sikh,Architecture,Brown,5.6,47,Sci-Fi|Photography|Gardening,5,Always online,Dark,1,Talk It Out,Yes,Romantic|Folk|R&B,Historical|Comedy
+333,Pooja Tiwari,Female,24,Kolkata,Christian,Science,Fair,5.7,51,Yoga|Gardening,1,Late replier,Dark,3,Confront Directly,Yes,Pop|Hip-Hop|Devotional,Animation|Biographical|Comedy
+334,Kartik Walia,Male,32,Hyderabad,Buddhist,Architecture,Fair,5.0,48,Painting|Reading,1,Fast Responder,Sarcastic,4,CoolDown First,No,Bollywood|Classical|Romantic|R&B,Action|Animation|Superhero|Horror
+335,Hina Patel,Female,37,Nagpur,Muslim,Design,Fair,5.5,74,Astronomy|Historical|Reading|Gaming|Cycling,5,Depends on mood,Absurd,1,CoolDown First,Yes,Indie|Romantic|Folk|Pop,Crime Thriller|Mystery|Animation|Horror
+336,Jyoti Malhotra,Female,41,Guwahati,Sikh,Commerce,Wheatish,5.1,47,Cricket|Music,5,Always online,Dark,3,Write It Out,Yes,Jazz|Rock,Sci-Fi|Horror|Superhero|Action
+337,Rohan Tiwari,Male,34,Patna,Hindu,Management,Brown,5.2,57,Anime|Reading|Cooking,4,Always online,Dark,5,Write It Out,No,Rock|Classical|Hip-Hop|Soft,Documentary|Biographical
+338,Kabir Mishra,Male,18,Ahmedabad,Buddhist,Arts,Dark,5.7,60,Reading|Painting|Cooking|Technology|Fitness,1,Depends on mood,Sarcastic,1,Avoid,Yes,Romantic|Soft|Rock|Jazz,Mystery|Fantasy
+339,Ananya Verma,Female,24,Pune,Christian,Commerce,Wheatish,6.1,91,Reading|Fashion|Travel,2,Fast Responder,Sarcastic,2,Avoid,Yes,Rap|Bollywood,Drama|Mystery
+340,Kunal Menon,Male,27,Surat,Muslim,Law,Brown,5.8,78,Anime|Historical|Cricket|Fashion|Cooking,2,Late replier,Pun-lover,3,Avoid,No,Pop|Devotional|R&B|Folk,Comedy|Adventure|Animation|Horror
+341,Pranav Tiwari,Male,19,Jaipur,Muslim,Pharmacy,Dark,5.2,50,Astronomy|Anime|Fitness|Movies|Painting,5,Depends on mood,Observational,5,Talk It Out,Yes,Indie|Hip-Hop|EDM,Documentary|Historical|Superhero|Biographical
+342,Uma Mukherjee,Female,38,Bhubaneswar,Buddhist,Engineering,Wheatish,5.2,57,Travel|Painting|Cooking|Music|Gardening,4,Late replier,Dry,3,Avoid,Yes,R&B|Romantic,Documentary|Animation|Sci-Fi
+343,Ayaan Singh,Male,32,Kochi,Jain,Law,Dark,5.5,72,Dancing|Yoga|Reading|Photography|Painting,1,Fast Responder,Observational,2,Avoid,Yes,Country|Romantic|Rock,Animation|Superhero|Mystery|Romance
+344,Tanvi Patel,Female,21,Bangalore,Christian,Engineering,Wheatish,5.3,88,Photography|Music|Astronomy|Cooking,5,Fast Responder,Self-deprecating,1,Avoid,No,R&B|Classical|Rap,Biographical|Mystery|Action|Documentary
+345,Tarun Mishra,Male,25,Pune,Sikh,Arts,Dark,5.8,74,Anime|Reading|Cooking|Gardening,4,Fast Responder,Observational,4,Write It Out,Yes,Soft|Folk|Country,Historical|Action|Documentary
+346,Bhavna Mishra,Female,31,Nagpur,Buddhist,Management,Brown,5.3,46,Cricket|Astronomy,3,Late replier,Pun-lover,4,Confront Directly,No,EDM|Classical,Documentary|Romance
+347,Tanya Sinha,Female,38,Lucknow,Hindu,Commerce,Fair,5.8,56,Astronomy|Yoga,1,Fast Responder,Absurd,1,Talk It Out,No,Pop|Rock,Animation|Romance|Documentary|Action
+348,Qudsia Sharma,Female,23,Chandigarh,Sikh,Management,Wheatish,6.2,53,Yoga|Anime|Painting|Cooking|Cricket,2,Depends on mood,Pun-lover,4,Confront Directly,No,Pop|EDM|Indie|Bollywood,Horror|Comedy|Action
+349,Amit Kumar,Male,44,Indore,Jain,Arts,Brown,6.1,76,Cycling|Technology|Sci-Fi|Anime|Music,4,Depends on mood,Self-deprecating,4,Write It Out,Yes,Pop|Soft|Folk,Drama|Documentary|Superhero|Mystery
+350,Shivam Patel,Male,30,Mumbai,Muslim,Commerce,Brown,6.0,79,Anime|Cooking|Yoga|Gardening,5,Asynchronous,Dark,1,CoolDown First,No,Jazz|Soft|Rock,Animation|Action
+351,Sneha Kumar,Female,38,Surat,Sikh,Law,Dark,6.0,70,Gaming|Photography,1,Fast Responder,Dark,4,Talk It Out,No,Romantic|EDM,Comedy|Historical|Documentary|Crime Thriller
+352,Swati Rao,Female,23,Delhi,Jain,Medicine,Wheatish,5.3,79,Fitness|Anime|Gaming|Photography|Cricket,4,Depends on mood,Dry,2,CoolDown First,Yes,Indie|Devotional|Bollywood,Mystery|Superhero|Historical|Adventure
+353,Vishal Agarwal,Male,32,Mumbai,Jain,Engineering,Fair,5.9,94,Travel|Dancing|Astronomy,2,Asynchronous,Sarcastic,4,CoolDown First,Yes,Rap|Pop|Bollywood,Romance|Comedy|Superhero|Mystery
+354,Deepak Singh,Male,31,Kochi,Hindu,Law,Brown,5.6,57,Fashion|Painting|Gardening,1,Fast Responder,Absurd,1,Avoid,No,Devotional|Classical,Sci-Fi|Action|Drama|Comedy
+355,Tanvi Kumar,Female,39,Jaipur,Buddhist,Design,Brown,5.0,58,Music|Yoga|Historical|Fitness|Photography,1,Late replier,Dark,4,Confront Directly,No,Bollywood|R&B,Sci-Fi|Adventure|Mystery|Documentary
+356,Kunal Verma,Male,37,Bhubaneswar,Sikh,Management,Wheatish,5.6,90,Travel|Gaming,5,Asynchronous,Self-deprecating,2,Talk It Out,Yes,Romantic|Devotional|Soft|Hip-Hop,Horror|Comedy|Crime Thriller
+357,Meera Singh,Female,25,Guwahati,Sikh,Law,Wheatish,5.3,86,Movies|Gardening,3,Asynchronous,Absurd,3,Avoid,Yes,EDM|Devotional,Comedy|Biographical|Mystery|Historical
+358,Kartik Banerjee,Male,34,Chandigarh,Muslim,Architecture,Fair,5.0,76,Cooking|Sci-Fi,2,Fast Responder,Dry,1,Confront Directly,Yes,EDM|Romantic,Historical|Documentary|Horror
+359,Manish Tiwari,Male,31,Kolkata,Jain,Arts,Brown,5.3,73,Photography|Yoga|Anime,3,Always online,Pun-lover,2,Talk It Out,No,EDM|Folk|Indie,Biographical|Crime Thriller|Superhero
+360,Sneha Banerjee,Female,31,Bangalore,Christian,Design,Wheatish,5.6,56,Painting|Cycling|Music|Technology,3,Always online,Observational,1,Avoid,Yes,Jazz|Pop|Soft|Rap,Action|Adventure
+361,Ojaswi Mukherjee,Female,31,Indore,Buddhist,Law,Dark,5.5,86,Gardening|Sci-Fi,1,Always online,Dry,2,Talk It Out,No,Hip-Hop|EDM|Indie|Jazz,Historical|Sci-Fi|Superhero|Action
+362,Komal Tiwari,Female,25,Coimbatore,Hindu,Law,Fair,5.8,86,Photography|Cycling|Cricket,3,Fast Responder,Dry,1,CoolDown First,Yes,Indie|Classical|Rap|Country,Superhero|Romance|Animation|Comedy
+363,Simran Sen,Female,26,Lucknow,Jain,Pharmacy,Dark,5.7,91,Anime|Historical|Dancing|Cricket|Photography,2,Always online,Self-deprecating,1,Confront Directly,No,Romantic|Country,Drama|Animation|Superhero|Mystery
+364,Komal Rao,Female,23,Bhopal,Muslim,Commerce,Wheatish,5.5,77,Cycling|Technology,2,Fast Responder,Absurd,1,Confront Directly,Yes,Country|Rap|Classical,Mystery|Fantasy|Romance
+365,Karan Saxena,Male,20,Indore,Hindu,Science,Fair,5.3,82,Yoga|Astronomy|Historical,1,Asynchronous,Self-deprecating,1,Write It Out,Yes,Pop|EDM,Drama|Fantasy
+366,Ojaswi Malhotra,Female,42,Chandigarh,Jain,Management,Brown,5.4,66,Travel|Dancing|Painting|Fashion,5,Asynchronous,Dark,3,CoolDown First,Yes,Rap|Indie|Classical,Adventure|Crime Thriller|Action|Fantasy
+367,Prateek Chaudhary,Male,40,Ahmedabad,Christian,Architecture,Dark,5.6,87,Gaming|Reading|Astronomy,3,Asynchronous,Dark,4,Confront Directly,No,Indie|Folk|R&B,Sci-Fi|Drama
+368,Divya Banerjee,Female,27,Guwahati,Muslim,Commerce,Fair,5.1,95,Music|Fashion,4,Fast Responder,Observational,1,Talk It Out,Yes,Pop|Soft,Historical|Romance|Adventure|Drama
+369,Deepak Bose,Male,30,Jaipur,Muslim,Science,Dark,6.1,87,Cricket|Fashion,4,Asynchronous,Dark,2,Write It Out,Yes,Hip-Hop|Classical|Indie|R&B,Historical|Drama|Mystery|Biographical
+370,Tanvi Mishra,Female,26,Hyderabad,Christian,Medicine,Fair,5.0,92,Historical|Technology|Dancing,2,Depends on mood,Pun-lover,5,CoolDown First,No,Folk|EDM,Adventure|Drama
+371,Aishwarya Ghosh,Female,43,Chennai,Jain,Design,Wheatish,5.0,45,Reading|Cricket|Music|Travel|Yoga,4,Fast Responder,Self-deprecating,2,CoolDown First,No,EDM|Indie|Romantic,Adventure|Historical|Fantasy
+372,Meera Ahuja,Female,27,Indore,Hindu,Law,Wheatish,6.0,58,Sci-Fi|Fitness|Yoga,4,Depends on mood,Dry,1,Write It Out,No,Classical|Bollywood|Jazz,Biographical|Drama|Adventure
+373,Prateek Saxena,Male,27,Pune,Buddhist,Pharmacy,Dark,5.0,65,Music|Cycling,2,Late replier,Dry,4,Talk It Out,No,Pop|Country,Comedy|Historical|Mystery|Action
+374,Tanya Patel,Female,39,Chennai,Sikh,Management,Wheatish,6.1,51,Yoga|Fitness|Sci-Fi|Historical,5,Depends on mood,Pun-lover,2,Talk It Out,Yes,Romantic|Pop,Documentary|Horror|Historical
+375,Vishal Joshi,Male,42,Surat,Buddhist,Management,Brown,5.7,73,Gaming|Historical|Technology|Anime,1,Always online,Absurd,1,Write It Out,No,Indie|Country|Romantic,Crime Thriller|Drama|Documentary|Mystery
+376,Ritika Luthra,Female,22,Hyderabad,Christian,Medicine,Wheatish,5.4,89,Painting|Fashion,5,Late replier,Observational,1,Write It Out,Yes,Bollywood|Romantic,Adventure|Fantasy
+377,Rakesh Khanna,Male,32,Chandigarh,Hindu,Engineering,Wheatish,5.6,86,Anime|Fashion|Photography,1,Asynchronous,Witty,5,Avoid,No,Soft|Classical|Bollywood|Devotional,Horror|Action
+378,Radhika Sinha,Female,22,Bhubaneswar,Sikh,Law,Brown,5.7,77,Historical|Sci-Fi|Travel,1,Fast Responder,Dry,3,Confront Directly,Yes,EDM|Pop|Folk|Hip-Hop,Crime Thriller|Historical|Fantasy
+379,Pooja Khanna,Female,26,Jaipur,Sikh,Commerce,Dark,5.5,61,Cricket|Fashion|Cooking|Anime|Photography,2,Depends on mood,Dry,4,Confront Directly,No,Classical|Devotional|Folk,Romance|Horror
+380,Neeraj Mehta,Male,39,Patna,Sikh,Medicine,Brown,5.7,68,Photography|Cricket|Travel|Astronomy,1,Asynchronous,Pun-lover,2,Talk It Out,Yes,Soft|EDM,Superhero|Horror|Fantasy|Documentary
+381,Prateek Das,Male,40,Bhubaneswar,Christian,Pharmacy,Brown,5.7,48,Reading|Painting|Fitness,3,Late replier,Pun-lover,4,Write It Out,Yes,Devotional|Bollywood|EDM,Crime Thriller|Mystery|Superhero|Biographical
+382,Tanya Chaudhary,Female,19,Bhopal,Buddhist,Arts,Dark,5.8,56,Dancing|Cycling|Movies|Music|Photography,4,Late replier,Absurd,3,CoolDown First,No,R&B|Hip-Hop|Romantic,Romance|Superhero|Historical|Comedy
+383,Deepak Luthra,Male,19,Bangalore,Buddhist,Science,Dark,6.0,45,Movies|Cricket|Yoga|Fashion|Historical,4,Asynchronous,Absurd,1,Talk It Out,No,Indie|Bollywood,Mystery|Fantasy|Action|Adventure
+384,Simran Chopra,Female,25,Kolkata,Hindu,Law,Wheatish,5.6,48,Yoga|Painting|Fitness|Dancing|Historical,3,Fast Responder,Witty,3,Avoid,No,Rock|Pop|Devotional,Mystery|Fantasy|Drama|Comedy
+385,Preeti Singh,Female,32,Guwahati,Sikh,Engineering,Brown,4.9,74,Music|Dancing|Historical|Gaming,3,Fast Responder,Pun-lover,3,CoolDown First,Yes,Jazz|Pop|Romantic,Animation|Crime Thriller|Drama|Romance
+386,Priya Reddy,Female,42,Jaipur,Muslim,Architecture,Dark,5.4,68,Fitness|Fashion|Photography|Historical|Cycling,4,Fast Responder,Dry,3,Talk It Out,Yes,Country|Rap|Indie,Romance|Comedy
+387,Ananya Nair,Female,30,Nagpur,Buddhist,Law,Fair,5.1,57,Photography|Historical|Gardening|Yoga|Movies,2,Depends on mood,Pun-lover,5,Talk It Out,Yes,Romantic|R&B,Crime Thriller|Superhero
+388,Preeti Sharma,Female,42,Ahmedabad,Hindu,Law,Dark,6.2,92,Gardening|Yoga,3,Depends on mood,Observational,1,Talk It Out,Yes,Soft|Indie|EDM|Country,Horror|Biographical
+389,Abhishek Tiwari,Male,39,Nagpur,Muslim,Architecture,Fair,5.8,77,Cooking|Technology|Cricket,2,Asynchronous,Dry,4,CoolDown First,No,Country|Soft,Action|Fantasy|Comedy
+390,Rohan Banerjee,Male,31,Kochi,Christian,Arts,Wheatish,5.3,75,Movies|Gardening,1,Depends on mood,Witty,3,Avoid,No,Indie|Classical|Pop,Superhero|Action|Crime Thriller
+391,Rakesh Gupta,Male,39,Chandigarh,Muslim,Science,Dark,5.3,83,Gardening|Fitness,3,Always online,Dark,3,Avoid,Yes,Bollywood|Devotional,Animation|Biographical|Crime Thriller|Sci-Fi
+392,Esha Sethi,Female,34,Guwahati,Christian,Arts,Brown,5.2,69,Historical|Cricket,5,Asynchronous,Sarcastic,5,Confront Directly,Yes,Jazz|Romantic|Rap|EDM,Sci-Fi|Horror|Historical|Documentary
+393,Neeraj Reddy,Male,19,Chennai,Muslim,Management,Brown,6.1,93,Dancing|Cycling|Historical|Gardening,1,Always online,Pun-lover,5,Write It Out,Yes,Folk|Rock,Crime Thriller|Horror|Action|Fantasy
+394,Manish Mukherjee,Male,33,Patna,Jain,Medicine,Wheatish,5.5,77,Fashion|Painting|Technology|Photography|Cooking,2,Asynchronous,Dry,5,Confront Directly,Yes,Jazz|EDM|Indie|R&B,Horror|Superhero|Comedy|Adventure
+395,Sanika Mehta,Female,23,Ahmedabad,Hindu,Pharmacy,Wheatish,5.3,85,Photography|Cricket|Astronomy,1,Fast Responder,Absurd,5,CoolDown First,Yes,Hip-Hop|Bollywood|Folk|Country,Romance|Historical|Animation
+396,Shreya Roy,Female,37,Lucknow,Christian,Engineering,Fair,6.0,59,Fitness|Photography|Gaming|Historical,4,Depends on mood,Absurd,4,Confront Directly,No,Pop|Folk|Bollywood,Crime Thriller|Documentary|Comedy
+397,Esha Reddy,Female,33,Bangalore,Sikh,Commerce,Dark,5.1,100,Cooking|Technology|Yoga,2,Depends on mood,Sarcastic,3,Confront Directly,Yes,Bollywood|Folk|Pop,Crime Thriller|Romance
+398,Sakshi Kapoor,Female,38,Indore,Hindu,Pharmacy,Wheatish,5.8,96,Astronomy|Historical,4,Always online,Sarcastic,1,CoolDown First,Yes,Pop|R&B,Horror|Crime Thriller
+399,Rakesh Patel,Male,35,Chandigarh,Buddhist,Medicine,Wheatish,5.1,93,Fitness|Music|Reading|Yoga|Cricket,2,Asynchronous,Self-deprecating,5,CoolDown First,Yes,Romantic|EDM,Romance|Animation|Drama
+400,Rakesh Mishra,Male,18,Ahmedabad,Sikh,Management,Wheatish,5.4,63,Painting|Historical|Yoga,2,Asynchronous,Absurd,1,Avoid,No,Folk|Hip-Hop,Sci-Fi|Romance
+401,Kartik Reddy,Male,23,Nagpur,Jain,Law,Wheatish,5.8,54,Astronomy|Music|Dancing|Historical,3,Always online,Dark,3,CoolDown First,Yes,R&B|Bollywood,Sci-Fi|Crime Thriller
+402,Lavanya Malhotra,Female,44,Bangalore,Hindu,Design,Dark,6.1,62,Anime|Reading|Cricket,2,Always online,Dark,3,Talk It Out,No,Indie|Classical|Folk,Sci-Fi|Crime Thriller|Biographical|Mystery
+403,Vishal Roy,Male,35,Coimbatore,Jain,Pharmacy,Dark,5.6,97,Painting|Anime|Gardening,5,Late replier,Absurd,1,Confront Directly,No,Pop|Rap,Sci-Fi|Animation
+404,Shreya Mehta,Female,19,Bhopal,Christian,Commerce,Brown,5.5,98,Travel|Cooking|Astronomy|Sci-Fi|Cricket,1,Fast Responder,Pun-lover,1,Talk It Out,No,Indie|Romantic,Fantasy|Romance|Documentary|Superhero
+405,Arjun Reddy,Male,29,Chennai,Hindu,Arts,Fair,4.9,98,Cricket|Fitness|Yoga|Astronomy|Music,4,Always online,Dark,4,CoolDown First,No,Soft|Devotional,Action|Fantasy|Biographical|Crime Thriller
+406,Rakesh Mukherjee,Male,44,Nagpur,Buddhist,Architecture,Brown,6.1,77,Travel|Gardening|Fitness|Photography,1,Late replier,Pun-lover,2,Confront Directly,No,Devotional|Pop|Classical|Soft,Animation|Fantasy|Romance|Historical
+407,Natasha Bose,Female,38,Indore,Sikh,Commerce,Fair,5.9,86,Cooking|Photography|Historical|Fashion|Anime,3,Late replier,Dark,1,Confront Directly,No,EDM|Romantic,Comedy|Fantasy
+408,Aditya Iyer,Male,35,Pune,Buddhist,Engineering,Wheatish,5.2,81,Technology|Yoga,1,Asynchronous,Dark,1,Avoid,Yes,R&B|Rock|Classical,Comedy|Sci-Fi|Biographical|Drama
+409,Shreya Patel,Female,28,Nagpur,Buddhist,Pharmacy,Fair,5.6,94,Gaming|Technology|Painting,4,Late replier,Sarcastic,3,Confront Directly,Yes,Jazz|Romantic|Bollywood|Rap,Comedy|Superhero|Biographical|Mystery
+410,Deepak Bhatia,Male,34,Guwahati,Buddhist,Pharmacy,Brown,5.5,53,Music|Dancing|Gardening|Sci-Fi,4,Fast Responder,Absurd,5,Write It Out,Yes,Folk|Bollywood,Romance|Biographical|Action
+411,Aditya Khanna,Male,45,Bangalore,Sikh,Medicine,Dark,5.3,63,Anime|Photography|Dancing,3,Asynchronous,Witty,2,Talk It Out,No,Rock|R&B|Jazz,Superhero|Crime Thriller|Romance|Fantasy
+412,Ananya Ghosh,Female,45,Lucknow,Sikh,Management,Wheatish,5.5,77,Dancing|Anime|Gardening|Movies,4,Depends on mood,Sarcastic,5,CoolDown First,Yes,Rap|EDM|Devotional|Soft,Horror|Drama
+413,Shivam Mukherjee,Male,45,Bangalore,Muslim,Management,Dark,5.8,67,Cycling|Fashion|Astronomy|Historical|Anime,2,Asynchronous,Pun-lover,4,Confront Directly,No,Romantic|Hip-Hop|Rap,Documentary|Comedy|Historical|Biographical
+414,Neha Chaudhary,Female,32,Mumbai,Jain,Commerce,Dark,5.1,58,Technology|Sci-Fi|Painting|Astronomy,3,Always online,Observational,2,CoolDown First,Yes,R&B|Bollywood,Horror|Superhero|Mystery
+415,Karan Reddy,Male,20,Jaipur,Sikh,Medicine,Brown,6.0,73,Movies|Cooking|Photography|Fitness|Sci-Fi,1,Always online,Dark,3,Confront Directly,Yes,Classical|Jazz|Rap,Historical|Biographical|Crime Thriller|Superhero
+416,Deepika Luthra,Female,30,Delhi,Jain,Design,Wheatish,5.0,87,Reading|Astronomy|Gaming,2,Always online,Dry,4,Avoid,Yes,Classical|Rock|EDM|Indie,Documentary|Adventure
+417,Amit Sethi,Male,21,Mumbai,Muslim,Arts,Dark,5.8,94,Astronomy|Painting|Cooking,3,Fast Responder,Absurd,5,CoolDown First,No,Devotional|Rock|Rap,Adventure|Superhero|Romance|Historical
+418,Monika Roy,Female,31,Bhopal,Christian,Pharmacy,Dark,5.6,93,Historical|Fitness|Cycling|Gardening,3,Fast Responder,Dry,5,Talk It Out,No,Rap|Bollywood|Indie,Drama|Mystery|Horror|Historical
+419,Karan Patel,Male,20,Delhi,Jain,Management,Fair,5.5,93,Cycling|Movies,5,Asynchronous,Self-deprecating,4,Confront Directly,Yes,EDM|Classical|Romantic,Adventure|Documentary
+420,Harsh Kapoor,Male,31,Indore,Hindu,Law,Wheatish,5.6,62,Music|Gardening|Travel|Gaming,4,Asynchronous,Sarcastic,1,Confront Directly,No,Rap|Indie|Folk|Hip-Hop,Crime Thriller|Fantasy|Drama
+421,Himanshu Mukherjee,Male,24,Guwahati,Buddhist,Management,Fair,5.9,81,Cricket|Painting|Fitness|Technology|Reading,5,Fast Responder,Pun-lover,2,CoolDown First,Yes,Romantic|Bollywood|Folk|Classical,Superhero|Horror|Animation|Crime Thriller
+422,Meera Joshi,Female,20,Delhi,Sikh,Engineering,Wheatish,4.9,90,Technology|Painting,1,Fast Responder,Observational,3,Confront Directly,Yes,Country|Pop|Rock|Rap,Adventure|Comedy|Historical|Drama
+423,Riya Chaudhary,Female,20,Chennai,Buddhist,Engineering,Fair,5.0,83,Historical|Cricket,3,Depends on mood,Dry,1,CoolDown First,No,Country|Rap|Pop,Romance|Documentary|Biographical
+424,Yash Kumar,Male,33,Bangalore,Muslim,Management,Dark,6.1,85,Fitness|Astronomy|Music|Gaming|Technology,5,Late replier,Sarcastic,1,Avoid,No,Folk|Country|EDM,Crime Thriller|Animation
+425,Neha Iyer,Female,37,Delhi,Jain,Engineering,Wheatish,5.2,68,Cooking|Gaming,3,Fast Responder,Absurd,1,Confront Directly,No,Jazz|Pop|Romantic,Historical|Animation|Mystery
+426,Monika Ahuja,Female,31,Kochi,Sikh,Arts,Brown,5.1,88,Painting|Historical|Music|Fitness,2,Always online,Pun-lover,4,Talk It Out,No,Folk|Romantic|Country,Drama|Comedy|Fantasy
+427,Esha Kumar,Female,32,Kolkata,Hindu,Pharmacy,Brown,5.7,63,Painting|Gaming|Historical|Fitness,3,Always online,Dry,3,Confront Directly,Yes,Bollywood|Hip-Hop,Crime Thriller|Biographical|Sci-Fi
+428,Rakesh Bose,Male,40,Delhi,Buddhist,Law,Wheatish,5.5,95,Travel|Fashion|Anime|Painting,3,Late replier,Absurd,5,Confront Directly,Yes,Rock|Indie|Folk|Bollywood,Fantasy|Mystery
+429,Komal Bose,Female,44,Chandigarh,Muslim,Arts,Fair,5.9,76,Photography|Gardening,1,Asynchronous,Observational,2,Write It Out,No,Classical|Pop|Folk|Devotional,Action|Mystery|Biographical
+430,Shubham Saxena,Male,22,Indore,Hindu,Pharmacy,Fair,5.3,46,Yoga|Historical,4,Depends on mood,Self-deprecating,3,Avoid,No,EDM|R&B,Documentary|Fantasy|Action
+431,Ritika Kapoor,Female,33,Hyderabad,Christian,Design,Fair,4.9,48,Cricket|Historical,3,Always online,Absurd,2,CoolDown First,Yes,Country|R&B|Hip-Hop|EDM,Superhero|Historical
+432,Abhishek Singh,Male,21,Mumbai,Christian,Medicine,Brown,5.3,84,Photography|Fitness|Cricket|Cycling|Historical,2,Depends on mood,Dry,5,Talk It Out,No,Romantic|EDM|Rap|Pop,Documentary|Mystery|Superhero|Horror
+433,Natasha Mishra,Female,20,Jaipur,Christian,Medicine,Brown,5.6,100,Cooking|Anime|Technology,4,Asynchronous,Absurd,1,Confront Directly,No,Pop|Jazz|Romantic,Comedy|Adventure|Fantasy
+434,Ritika Kapoor,Female,38,Chennai,Jain,Medicine,Wheatish,5.2,68,Cycling|Movies|Cooking|Painting|Fashion,1,Depends on mood,Pun-lover,2,Avoid,Yes,Jazz|Romantic,Romance|Comedy|Action|Documentary
+435,Rajesh Verma,Male,33,Kochi,Sikh,Law,Brown,5.1,80,Dancing|Gardening,2,Fast Responder,Pun-lover,5,Talk It Out,No,Jazz|Rock,Romance|Action|Mystery
+436,Komal Iyer,Female,27,Pune,Sikh,Commerce,Brown,5.6,76,Historical|Sci-Fi|Travel|Astronomy|Fashion,1,Asynchronous,Sarcastic,5,Avoid,Yes,EDM|Romantic,Comedy|Fantasy|Historical
+437,Hina Mukherjee,Female,21,Ahmedabad,Buddhist,Science,Dark,5.2,95,Dancing|Music|Technology,1,Asynchronous,Dry,5,Write It Out,No,Rock|Rap|Indie|Pop,Sci-Fi|Mystery
+438,Deepak Pillai,Male,28,Surat,Muslim,Engineering,Dark,5.5,46,Photography|Anime|Fitness,1,Late replier,Dark,4,Write It Out,Yes,Rap|Pop|Jazz,Action|Adventure
+439,Shivam Saxena,Male,44,Ahmedabad,Jain,Pharmacy,Wheatish,5.9,94,Historical|Music,3,Always online,Observational,3,Write It Out,No,Jazz|Rock|Hip-Hop|Country,Adventure|Sci-Fi
+440,Bhavna Chopra,Female,42,Guwahati,Sikh,Medicine,Brown,5.8,91,Cricket|Gardening,2,Fast Responder,Dark,4,CoolDown First,Yes,Indie|Country|Classical|Hip-Hop,Historical|Romance
+441,Vishal Patel,Male,26,Patna,Sikh,Pharmacy,Wheatish,5.2,88,Reading|Painting|Gardening|Photography,3,Fast Responder,Sarcastic,5,Write It Out,No,Romantic|Classical|R&B|Jazz,Biographical|Superhero|Sci-Fi|Horror
+442,Rakesh Ahuja,Male,39,Chennai,Sikh,Commerce,Brown,5.7,87,Music|Yoga|Astronomy,1,Depends on mood,Sarcastic,4,CoolDown First,Yes,Rap|Folk|Romantic,Documentary|Horror
+443,Ravi Das,Male,39,Delhi,Hindu,Science,Wheatish,5.4,63,Anime|Photography|Cricket,2,Always online,Witty,3,Confront Directly,Yes,Country|Hip-Hop|Pop,Mystery|Drama|Adventure|Biographical
+444,Abhishek Agarwal,Male,37,Lucknow,Muslim,Design,Dark,5.8,65,Cooking|Photography|Cricket,4,Late replier,Absurd,3,Avoid,Yes,Folk|Bollywood|Jazz,Crime Thriller|Drama|Biographical|Adventure
+445,Rahul Chopra,Male,32,Chandigarh,Jain,Law,Dark,5.4,74,Gardening|Cycling|Gaming|Fashion|Astronomy,1,Fast Responder,Self-deprecating,2,Write It Out,No,Folk|EDM,Superhero|Horror|Action|Drama
+446,Tarun Sharma,Male,32,Kochi,Sikh,Engineering,Fair,5.0,98,Reading|Historical,3,Late replier,Observational,3,CoolDown First,Yes,Folk|Bollywood|EDM|Indie,Action|Historical|Comedy|Animation
+447,Himanshu Ahuja,Male,22,Ahmedabad,Buddhist,Commerce,Brown,5.7,91,Yoga|Cooking,1,Asynchronous,Sarcastic,2,Write It Out,Yes,Romantic|Pop|Rap|Country,Action|Adventure|Animation
+448,Hina Gupta,Female,21,Lucknow,Sikh,Architecture,Wheatish,6.0,98,Astronomy|Cycling|Historical|Gardening,2,Asynchronous,Dry,2,Confront Directly,Yes,Indie|Country|EDM|Pop,Documentary|Horror|Adventure
+449,Ayaan Ahuja,Male,29,Jaipur,Sikh,Management,Fair,5.5,97,Cricket|Gaming|Music|Cycling|Historical,5,Always online,Sarcastic,5,Avoid,Yes,Bollywood|Country|Folk|Jazz,Superhero|Sci-Fi
+450,Shubham Kapoor,Male,26,Delhi,Muslim,Law,Wheatish,5.4,90,Movies|Anime|Fitness|Cricket|Dancing,5,Depends on mood,Observational,2,Avoid,No,Romantic|Rap|Bollywood,Drama|Documentary|Fantasy
+451,Shivam Bhatia,Male,42,Kochi,Christian,Commerce,Brown,5.7,82,Technology|Painting|Anime|Sci-Fi,1,Fast Responder,Absurd,1,CoolDown First,No,Jazz|Hip-Hop|R&B|Pop,Biographical|Comedy|Romance|Crime Thriller
+452,Jyoti Kumar,Female,19,Guwahati,Christian,Medicine,Fair,6.0,49,Dancing|Gaming|Fitness|Reading|Historical,4,Always online,Dry,5,Write It Out,Yes,Rock|Jazz,Mystery|Horror|Comedy
+453,Deepak Sen,Male,44,Kochi,Muslim,Medicine,Fair,5.7,87,Cooking|Sci-Fi,2,Asynchronous,Dark,4,Write It Out,Yes,Soft|Bollywood|Indie,Mystery|Animation|Documentary|Comedy
+454,Shivam Malhotra,Male,34,Bhopal,Christian,Design,Wheatish,5.9,73,Painting|Anime|Technology|Cricket|Music,1,Asynchronous,Observational,2,CoolDown First,No,Pop|Rap,Superhero|Adventure|Horror
+455,Deepika Kumar,Female,45,Kolkata,Christian,Medicine,Wheatish,6.0,84,Painting|Sci-Fi|Fashion|Historical,5,Always online,Self-deprecating,1,CoolDown First,No,Rock|Pop|Hip-Hop,Crime Thriller|Comedy
+456,Riya Tiwari,Female,33,Bangalore,Jain,Design,Fair,5.3,49,Astronomy|Anime|Fashion|Yoga|Cricket,3,Asynchronous,Witty,1,Talk It Out,Yes,Hip-Hop|Classical|Jazz|Rock,Action|Superhero
+457,Manish Dhawan,Male,37,Indore,Buddhist,Engineering,Dark,5.0,94,Cricket|Gardening|Technology|Astronomy|Historical,4,Asynchronous,Dark,3,Confront Directly,No,Country|Devotional|Pop,Romance|Fantasy
+458,Sachin Roy,Male,41,Patna,Jain,Engineering,Fair,6.0,60,Anime|Sci-Fi,2,Always online,Dry,3,CoolDown First,No,Folk|Bollywood|Pop,Crime Thriller|Fantasy|Drama
+459,Neha Kumar,Female,20,Jaipur,Jain,Arts,Dark,5.8,97,Travel|Cycling|Music|Dancing,5,Depends on mood,Absurd,5,Avoid,No,EDM|Country|Romantic|Devotional,Superhero|Drama|Historical
+460,Swati Joshi,Female,24,Chennai,Jain,Arts,Brown,5.9,58,Dancing|Cricket,1,Fast Responder,Observational,4,CoolDown First,Yes,Rap|Devotional|Rock,Fantasy|Drama|Horror
+461,Rohan Chaudhary,Male,45,Guwahati,Sikh,Architecture,Fair,6.0,69,Sci-Fi|Travel|Cooking|Painting|Fitness,4,Late replier,Sarcastic,3,CoolDown First,No,Country|Folk,Superhero|Adventure|Horror
+462,Arjun Chatterjee,Male,41,Guwahati,Sikh,Management,Fair,5.9,80,Music|Fashion|Cycling|Gardening|Photography,2,Always online,Observational,2,Confront Directly,Yes,R&B|Bollywood|Rock,Comedy|Biographical
+463,Bhavna Luthra,Female,30,Mumbai,Jain,Science,Brown,5.2,61,Historical|Music,5,Depends on mood,Self-deprecating,2,Talk It Out,No,Jazz|Devotional,Action|Sci-Fi|Documentary
+464,Yash Gupta,Male,36,Bangalore,Christian,Design,Brown,6.1,73,Photography|Astronomy|Technology,4,Fast Responder,Absurd,2,Confront Directly,Yes,Romantic|Bollywood,Crime Thriller|Mystery
+465,Uma Bose,Female,19,Patna,Buddhist,Arts,Fair,6.1,61,Gaming|Dancing|Fashion|Sci-Fi,5,Fast Responder,Dark,1,CoolDown First,No,EDM|Romantic,Comedy|Sci-Fi
+466,Jyoti Kumar,Female,38,Nagpur,Christian,Commerce,Fair,5.3,95,Reading|Gardening|Dancing|Yoga,3,Late replier,Sarcastic,2,Avoid,Yes,Country|Soft|Folk,Romance|Fantasy
+467,Pranav Bhatia,Male,40,Kochi,Jain,Law,Wheatish,5.4,82,Cricket|Painting,1,Asynchronous,Absurd,5,Write It Out,No,Indie|Romantic|EDM|Devotional,Documentary|Mystery|Animation|Biographical
+468,Aishwarya Chaudhary,Female,24,Bhubaneswar,Christian,Arts,Brown,5.2,94,Travel|Cycling|Reading|Historical,2,Always online,Pun-lover,3,CoolDown First,No,EDM|Romantic|Hip-Hop|Bollywood,Fantasy|Comedy|Documentary
+469,Tanvi Luthra,Female,44,Chennai,Jain,Arts,Dark,5.8,87,Astronomy|Photography|Music,3,Depends on mood,Witty,1,Talk It Out,No,Soft|Folk|Jazz|Bollywood,Superhero|Crime Thriller
+470,Priya Rao,Female,21,Nagpur,Christian,Pharmacy,Dark,5.9,53,Gardening|Gaming,2,Asynchronous,Dry,5,Write It Out,No,Hip-Hop|Soft|Classical,Animation|Comedy|Historical|Horror
+471,Kunal Chatterjee,Male,36,Guwahati,Jain,Medicine,Fair,5.0,67,Gardening|Cycling|Astronomy|Music|Yoga,2,Fast Responder,Witty,2,CoolDown First,No,Bollywood|Jazz|Classical|Hip-Hop,Crime Thriller|Animation|Historical
+472,Divya Mishra,Female,27,Coimbatore,Christian,Engineering,Dark,5.3,69,Fitness|Cricket|Sci-Fi|Cooking,4,Late replier,Self-deprecating,5,Write It Out,No,Hip-Hop|Rock,Romance|Horror
+473,Ojaswi Sinha,Female,25,Kolkata,Christian,Science,Fair,6.1,87,Cricket|Historical|Cooking|Movies,2,Asynchronous,Sarcastic,5,Write It Out,Yes,Jazz|Rap,Sci-Fi|Comedy
+474,Tanya Sen,Female,41,Surat,Jain,Commerce,Dark,5.3,52,Cycling|Gardening,4,Depends on mood,Witty,2,Avoid,Yes,R&B|Romantic|Indie,Historical|Romance
+475,Simran Bhatia,Female,28,Jaipur,Sikh,Pharmacy,Fair,5.8,65,Gardening|Historical,5,Depends on mood,Absurd,5,CoolDown First,Yes,Soft|Folk,Adventure|Comedy|Mystery
+476,Abhishek Malhotra,Male,22,Coimbatore,Muslim,Architecture,Brown,5.1,85,Movies|Cooking,1,Always online,Witty,4,Write It Out,Yes,Soft|Devotional|Classical|Indie,Fantasy|Drama|Mystery
+477,Harsh Malhotra,Male,34,Kolkata,Christian,Arts,Brown,5.8,76,Astronomy|Dancing|Fashion|Yoga|Music,1,Fast Responder,Witty,3,Talk It Out,No,Pop|Bollywood|Classical,Crime Thriller|Documentary
+478,Neha Das,Female,40,Indore,Buddhist,Commerce,Dark,6.0,100,Astronomy|Gardening|Travel|Gaming|Music,3,Late replier,Absurd,4,CoolDown First,No,Bollywood|Hip-Hop|Classical,Biographical|Documentary|Drama
+479,Aditi Gupta,Female,26,Coimbatore,Buddhist,Arts,Brown,5.7,47,Cycling|Gardening|Travel|Fitness,5,Fast Responder,Witty,5,Write It Out,No,Folk|EDM,Historical|Action
+480,Kavya Chatterjee,Female,29,Patna,Hindu,Engineering,Wheatish,5.4,57,Fashion|Painting|Travel,3,Fast Responder,Dark,3,Talk It Out,Yes,Indie|Pop|Devotional|R&B,Biographical|Animation
+481,Aayush Mukherjee,Male,43,Coimbatore,Hindu,Commerce,Brown,5.3,59,Sci-Fi|Photography|Historical,4,Always online,Dry,3,CoolDown First,Yes,EDM|Indie,Biographical|Historical|Drama|Action
+482,Neeraj Tandon,Male,22,Hyderabad,Buddhist,Design,Dark,5.2,83,Reading|Gardening|Movies|Gaming,3,Depends on mood,Observational,2,CoolDown First,No,Folk|Jazz|Classical|Rock,Romance|Comedy|Drama
+483,Natasha Saxena,Female,40,Patna,Jain,Arts,Dark,4.9,76,Dancing|Fashion|Historical|Cycling|Travel,5,Asynchronous,Pun-lover,2,Talk It Out,No,Folk|Romantic|Bollywood,Sci-Fi|Crime Thriller|Biographical
+484,Aman Khanna,Male,23,Pune,Sikh,Design,Wheatish,5.0,70,Movies|Technology|Travel|Sci-Fi|Yoga,3,Always online,Self-deprecating,3,Confront Directly,Yes,Indie|Folk|Rap,Adventure|Action|Horror
+485,Himanshu Ahuja,Male,35,Coimbatore,Christian,Arts,Brown,5.5,75,Historical|Gardening,1,Always online,Dry,1,Confront Directly,Yes,Pop|Jazz,Action|Drama
+486,Simran Chopra,Female,33,Chennai,Buddhist,Pharmacy,Dark,5.4,63,Gardening|Music,3,Late replier,Dark,5,Avoid,Yes,Rock|EDM,Comedy|Biographical|Fantasy|Historical
+487,Qudsia Tandon,Female,26,Coimbatore,Sikh,Arts,Brown,6.1,91,Fitness|Movies|Yoga,1,Depends on mood,Pun-lover,2,Confront Directly,No,Devotional|Rock,Comedy|Superhero|Historical|Romance
+488,Bhavna Patel,Female,19,Guwahati,Sikh,Design,Wheatish,5.0,85,Dancing|Gaming|Cooking,3,Depends on mood,Pun-lover,5,Avoid,No,R&B|Classical|Rock|EDM,Mystery|Superhero|Comedy|Romance
+489,Aman Menon,Male,26,Kolkata,Christian,Design,Fair,5.1,78,Reading|Technology|Photography|Yoga|Cooking,2,Asynchronous,Absurd,2,CoolDown First,Yes,Soft|Jazz,Sci-Fi|Romance
+490,Rahul Bhatia,Male,43,Surat,Sikh,Architecture,Brown,5.3,93,Travel|Fashion,4,Always online,Pun-lover,4,Avoid,No,Hip-Hop|EDM|Romantic|Folk,Crime Thriller|Mystery
+491,Anjali Sen,Female,35,Surat,Sikh,Science,Fair,5.6,72,Fitness|Gaming|Dancing|Cycling,3,Always online,Absurd,5,Write It Out,Yes,Hip-Hop|Soft|Indie,Comedy|Documentary
+492,Qudsia Iyer,Female,18,Bhubaneswar,Christian,Law,Fair,6.1,61,Astronomy|Photography,1,Depends on mood,Observational,4,CoolDown First,No,Bollywood|Devotional|Folk,Adventure|Historical
+493,Vaishnavi Kapoor,Female,33,Kolkata,Sikh,Pharmacy,Fair,4.9,46,Fitness|Cricket|Anime,4,Asynchronous,Sarcastic,4,CoolDown First,No,Rap|EDM,Adventure|Comedy|Mystery
+494,Kunal Bose,Male,40,Kolkata,Jain,Law,Fair,6.1,70,Sci-Fi|Anime|Cooking|Movies|Cricket,3,Asynchronous,Dry,4,CoolDown First,No,Pop|Indie|EDM|Classical,Mystery|Historical
+495,Aditya Chaudhary,Male,35,Bhopal,Hindu,Law,Dark,5.6,89,Technology|Cycling,1,Asynchronous,Witty,2,CoolDown First,Yes,Folk|Bollywood|Devotional,Biographical|Action
+496,Mohit Kapoor,Male,20,Ahmedabad,Christian,Arts,Wheatish,5.3,69,Fitness|Photography|Cricket|Reading,4,Fast Responder,Absurd,3,Confront Directly,Yes,Rock|Indie|Jazz,Romance|Documentary|Sci-Fi
+497,Deepika Chopra,Female,32,Kolkata,Hindu,Design,Dark,5.1,81,Gardening|Dancing|Music,2,Depends on mood,Self-deprecating,1,Write It Out,Yes,Pop|Jazz|Rock,Superhero|Romance
+498,Dev Nair,Male,32,Bhubaneswar,Christian,Law,Dark,5.8,47,Historical|Dancing|Gaming|Fitness,4,Always online,Dark,3,CoolDown First,Yes,Rock|Soft|Jazz,Crime Thriller|Biographical|Action|Documentary
+499,Uma Luthra,Female,40,Nagpur,Buddhist,Management,Dark,6.0,61,Astronomy|Reading|Yoga|Painting,3,Asynchronous,Absurd,5,CoolDown First,No,R&B|Rock|Folk,Fantasy|Action|Crime Thriller
+500,Aditya Tandon,Male,40,Kochi,Muslim,Design,Wheatish,5.1,66,Anime|Music,2,Depends on mood,Observational,4,Confront Directly,No,Bollywood|Soft,Superhero|Crime Thriller
