@@ -329,8 +329,21 @@ elif tab == "➕ Add Profile":
         movies=st.multiselect("Movie categories",["Action","Romance","Crime Thriller","Comedy","Horror","Sci-Fi","Drama","Documentary","Animation","Fantasy","Mystery","Historical","Biographical","Adventure","Superhero"],default=["Action","Romance"])
     st.info("📌 Profile will be saved permanently. The model will retrain with the new entry.", icon="ℹ️")
     if st.button("💾 Save Profile to Dataset", type="primary", use_container_width=True):
-        if not name.strip(): st.error("Please enter a name.")
-        elif not interests or not music or not movies: st.warning("Select at least one interest, music genre, and movie category.")
+        required_errors = []
+
+        if not name.strip():
+            required_errors.append("Name is required")
+        if not caste.strip():
+            required_errors.append("Caste/Community is required")
+        if not interests:
+            required_errors.append("Select at least one Interest")
+        if not music:
+            required_errors.append("Select at least one Music Genre")
+        if not movies:
+            required_errors.append("Select at least one Movie Category")
+
+        if required_errors:
+            st.error("Please complete all required fields:\n\n• " + "\n• ".join(required_errors))
         else:
             seed = name.strip().replace(" ","")
             g_p  = "male" if gender=="Male" else "female"
