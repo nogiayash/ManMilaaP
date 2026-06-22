@@ -6,11 +6,23 @@ import pandas as pd
 import numpy as np
 import plotly.express as px
 import plotly.graph_objects as go
+import os, base64, time
 
 from utils.helpers import load_dataset, save_new_profile, format_income, DATA_PATH
 from models.recommender import VibeRecommender
 
 st.set_page_config(page_title="Man MilaaP 💘", page_icon="💘", layout="wide")
+
+UPLOAD_DIR = "uploads/profile_photos"
+os.makedirs(UPLOAD_DIR, exist_ok=True)
+
+def image_to_base64(path):
+    try:
+        with open(path, "rb") as f:
+            return base64.b64encode(f.read()).decode()
+    except:
+        return None
+
 
 st.markdown("""
 <style>
@@ -67,9 +79,47 @@ def bar(val, mx=5):
     return f'<div class="progress-wrap"><div class="progress-fill" style="width:{pct}%"></div></div>'
 def avatar(url, name, w=56):
     ini = initials(name)
+
+    # URL images
     if isinstance(url, str) and url.startswith("http"):
-        return f'<img src="{url}" style="width:{w}px;height:{w}px;border-radius:50%;object-fit:cover;border:2px solid #CECBF6;flex-shrink:0" onerror="this.style.display=\'none\'">'
-    return f'<div style="width:{w}px;height:{w}px;border-radius:50%;background:#EEEDFE;color:#3C3489;display:flex;align-items:center;justify-content:center;font-size:{w//3}px;font-weight:600;flex-shrink:0">{ini}</div>'
+        return f'''
+        <img src="{url}"
+        style="width:{w}px;height:{w}px;border-radius:50%;
+        object-fit:cover;border:2px solid #CECBF6;flex-shrink:0"
+        onerror="this.style.display='none'">
+        '''
+
+    # Local uploaded images
+    if isinstance(url, str) and os.path.exists(url):
+        try:
+            with open(url, "rb") as img:
+                encoded = base64.b64encode(img.read()).decode()
+
+            return f'''
+            <img src="data:image/jpeg;base64,{encoded}"
+            style="width:{w}px;height:{w}px;border-radius:50%;
+            object-fit:cover;border:2px solid #CECBF6;flex-shrink:0">
+            '''
+        except:
+            pass
+
+    # Fallback initials avatar
+    return f'''
+    <div style="
+        width:{w}px;
+        height:{w}px;
+        border-radius:50%;
+        background:#EEEDFE;
+        color:#3C3489;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        font-size:{w//3}px;
+        font-weight:600;
+        flex-shrink:0">
+        {ini}
+    </div>
+    '''
 
 def explain_match(t, m):
     reasons = []
@@ -92,72 +142,61 @@ def explain_match(t, m):
     except: pass
     return reasons[:5] if reasons else ["High overall personality similarity"]
 
+
 def render_profile(p):
-    st.markdown(f"""
-    <div class="profile-card">
-      <div style="display:flex;align-items:center;gap:16px;margin-bottom:12px">
-        {avatar(p.get('profile_picture',''), p.get('name','?'), 56)}
-        <div>
-          <h3 style="margin:0;font-size:20px;color:#111">{p.get('name','—')}</h3>
-          <p style="color:#6b7280;font-size:14px;margin:2px 0 0 0">{p.get('gender','?')} · Age {p.get('age','?')} · {p.get('city','?')}, {p.get('state','?')}</p>
-          <p style="color:#9ca3af;font-size:13px;margin:2px 0 0 0">{p.get('religion','?')} · {p.get('caste_community','?')}</p>
+    pic = p.get("profile_picture", "")
+
+    col1, col2 = st.columns([1, 5])
+
+    with col1:
+        if pic and isinstance(pic, str) and os.path.exists(pic):
+            st.image(pic, width=150)
+        elif pic and isinstance(pic, str) and pic.startswith("http"):
+            st.image(pic, width=150)
+
+    with col2:
+        st.markdown(f"""
+        <div class="profile-card">
+            <h3 style="margin:0;color:#111">{p.get('name','—')}</h3>
+            <p style="color:#6b7280">
+                {p.get('gender','?')} · Age {p.get('age','?')} ·
+                {p.get('city','?')}, {p.get('state','?')}
+            </p>
+            <p style="color:#9ca3af">
+                {p.get('religion','?')} · {p.get('caste_community','?')}
+            </p>
         </div>
-      </div>
-      <hr class="divider">
-      <div style="margin-bottom:10px">
-        <div class="stat-pill"><span>Profession</span>{p.get('profession','—')}</div>
-        <div class="stat-pill"><span>Education</span>{p.get('education_stream','—')}</div>
-        <div class="stat-pill"><span>Income</span>{format_income(p.get('annual_income_inr',0))}</div>
-        <div class="stat-pill"><span>Humor</span>{p.get('humor_style','—')}</div>
-        <div class="stat-pill"><span>Texting</span>{p.get('texting_speed','—')}</div>
-        <div class="stat-pill"><span>Conflict</span>{p.get('conflict_style','—')}</div>
-        <div class="stat-pill"><span>Spiritual</span>{p.get('spiritual','—')}</div>
-        <div class="stat-pill"><span>Height</span>{p.get('height_ft','—')} ft</div>
-        <div class="stat-pill"><span>Weight</span>{p.get('weight_kg','—')} kg</div>
-        <div class="stat-pill"><span>Skin</span>{p.get('skin_colour','—')}</div>
-      </div>
-      <div style="margin-bottom:6px">
-        <span style="font-size:12px;color:#9ca3af">Social battery ({p.get('social_battery','?')}/5)</span>{bar(p.get('social_battery',0))}
-        <span style="font-size:12px;color:#9ca3af">Spontaneity ({p.get('spontaneity_score','?')}/5)</span>{bar(p.get('spontaneity_score',0))}
-      </div>
-      <div style="margin-top:8px">
-        {tags_html(p.get('interests',''),'tag-purple')}
-        {tags_html(p.get('music_genres',''),'tag-teal')}
-        {tags_html(p.get('movie_categories',''),'tag-amber')}
-      </div>
-    </div>""", unsafe_allow_html=True)
+        """, unsafe_allow_html=True)
+
+
 
 def render_match(p, rank, target):
     pct = round(p['similarity_score']*100,1)
-    sc  = score_class(p['similarity_score'])
     reasons = explain_match(target, p)
-    why_rows = "".join(f'<div class="why-row"><div class="why-dot"></div>{r}</div>' for r in reasons)
-    st.markdown(f"""
-    <div class="match-card">
-      <div class="rank">#{rank}</div>
-      <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px">
-        {avatar(p.get('profile_picture',''), p.get('name','?'), 44)}
-        <div style="flex:1">
-          <h4>{p.get('name','—')}</h4>
-          <p style="color:#6b7280;font-size:13px;margin:0">{p.get('age','?')} · {p.get('city','?')}, {p.get('state','?')} · {p.get('profession','?')}</p>
-          <p style="color:#9ca3af;font-size:12px;margin:2px 0 0 0">{p.get('religion','?')} · {p.get('caste_community','?')} · {format_income(p.get('annual_income_inr',0))}</p>
+
+    pic = p.get("profile_picture", "")
+
+    c1, c2 = st.columns([1, 6])
+
+    with c1:
+        if pic and isinstance(pic, str):
+            if os.path.exists(pic) or pic.startswith("http"):
+                st.image(pic, width=100)
+
+    with c2:
+        st.markdown(f"""
+        <div class="match-card">
+            <div class="rank">#{rank}</div>
+            <h4>{p.get('name','—')}</h4>
+            <p>{pct}% Match</p>
+            <p>{p.get('age','?')} · {p.get('city','?')}, {p.get('state','?')}</p>
         </div>
-        <span class="score-badge {sc}">{pct}% match</span>
-      </div>
-      {bar(p['similarity_score'], mx=1)}
-      <div style="margin-bottom:6px">{tags_html(p.get('interests',''),'tag-purple')}</div>
-      <div style="font-size:13px;color:#6b7280;display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px">
-        <span>😄 {p.get('humor_style','—')}</span>
-        <span>💬 {p.get('texting_speed','—')}</span>
-        <span>⚡ {p.get('spontaneity_score','?')}/5</span>
-        <span>🔋 {p.get('social_battery','?')}/5</span>
-        <span>🙏 {p.get('spiritual','—')}</span>
-        <span>📚 {p.get('education_stream','—')}</span>
-      </div>
-      <div class="why-card">
-        <h5>✨ WHY YOU MATCH</h5>{why_rows}
-      </div>
-    </div>""", unsafe_allow_html=True)
+        """, unsafe_allow_html=True)
+
+        with st.expander("✨ Why you match"):
+            for r in reasons:
+                st.write("•", r)
+
 
 def score_chart(scores, matches=None):
     fig = go.Figure()
@@ -327,27 +366,37 @@ elif tab == "➕ Add Profile":
         interests=st.multiselect("Interests",["Gaming","Sci-Fi","Anime","Historical","Cricket","Fitness","Cooking","Travel","Photography","Music","Reading","Dancing","Painting","Gardening","Cycling","Yoga","Movies","Fashion","Technology","Astronomy"],default=["Gaming","Anime"])
         music=st.multiselect("Music genres",["Devotional","Romantic","Soft","Pop","Rock","Hip-Hop","Classical","Jazz","EDM","Folk","Bollywood","Indie","R&B","Rap","Country"],default=["Devotional","Romantic"])
         movies=st.multiselect("Movie categories",["Action","Romance","Crime Thriller","Comedy","Horror","Sci-Fi","Drama","Documentary","Animation","Fantasy","Mystery","Historical","Biographical","Adventure","Superhero"],default=["Action","Romance"])
+
+    st.markdown("### 📷 Profile Photo")
+    profile_photo = st.file_uploader(
+    "Upload Profile Photo (Optional)",
+    type=["jpg", "jpeg", "png"]
+    )
+    if profile_photo:
+        st.image(profile_photo, width=220)
+        
     st.info("📌 Profile will be saved permanently. The model will retrain with the new entry.", icon="ℹ️")
     if st.button("💾 Save Profile to Dataset", type="primary", use_container_width=True):
-        required_errors = []
-
-        if not name.strip():
-            required_errors.append("Name is required")
-        if not caste.strip():
-            required_errors.append("Caste/Community is required")
-        if not interests:
-            required_errors.append("Select at least one Interest")
-        if not music:
-            required_errors.append("Select at least one Music Genre")
-        if not movies:
-            required_errors.append("Select at least one Movie Category")
-
-        if required_errors:
-            st.error("Please complete all required fields:\n\n• " + "\n• ".join(required_errors))
+        if not name.strip(): st.error("Please enter a name.")
+        elif not interests or not music or not movies: st.warning("Select at least one interest, music genre, and movie category.")
         else:
             seed = name.strip().replace(" ","")
             g_p  = "male" if gender=="Male" else "female"
-            pic  = f"https://api.dicebear.com/9.x/avataaars/svg?seed={seed}&gender={g_p}"
+            if profile_photo:
+                ext = profile_photo.name.split(".")[-1]
+
+                filename = f"{name.strip().replace(' ','_')}_{int(time.time())}.{ext}"
+
+                filepath = os.path.join(UPLOAD_DIR, filename)
+
+                with open(filepath, "wb") as f:
+                    f.write(profile_photo.getbuffer())
+
+                pic = filepath
+            else:
+                seed = name.strip().replace(" ","")
+                g_p  = "male" if gender=="Male" else "female"
+                pic  = f"https://api.dicebear.com/9.x/avataaars/svg?seed={seed}&gender={g_p}"
             profile = dict(name=name.strip(),gender=gender,age=age,city=city,state=state,
                            religion=religion,caste_community=caste,education_stream=edu,
                            profession=profession,annual_income_inr=int(income),skin_colour=skin,

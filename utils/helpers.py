@@ -2,6 +2,7 @@
 
 import os
 import pandas as pd
+import tempfile
 
 DATA_PATH = "data/user_profiles_enriched.csv"
 
@@ -21,7 +22,19 @@ def save_new_profile(profile: dict, path: str = DATA_PATH) -> int:
     # Align columns to existing CSV
     ordered = {col: profile.get(col, "") for col in df.columns}
     new_row = pd.DataFrame([ordered])
-    new_row.to_csv(path, mode="a", header=False, index=False)
+    # Write entire dataframe to avoid file lock issues during append
+    df = pd.concat([df, new_row], ignore_index=True)
+    
+    # Use atomic write: write to temp file, then replace
+    with tempfile.NamedTemporaryFile(mode='w', delete=False, suffix='.csv', dir=os.path.dirname(path) or '.') as tmp:
+        tmp_path = tmp.name
+    try:
+        df.to_csv(tmp_path, index=False)
+        os.replace(tmp_path, path)
+    except:
+        if os.path.exists(tmp_path):
+            os.remove(tmp_path)
+        raise
     return new_id
 
 
