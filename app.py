@@ -209,8 +209,8 @@ if tab == "🔍 Find by ID":
     with c1: uid = st.number_input(f"User ID (1–{int(df_now['id'].max())})", min_value=1, max_value=int(df_now['id'].max()), value=5)
     with c2:
         st.markdown("<br>", unsafe_allow_html=True)
-        go = st.button("🔍 Find Matches", type="primary", use_container_width=True)
-    if go:
+        find_btn = st.button("🔍 Find Matches", type="primary", use_container_width=True)
+    if find_btn:
         with st.spinner("Calculating…"):
             target  = recommender.get_profile(uid)
             matches = recommender.recommend(uid, top_n, opp, min_sc/100, active_f or None)
@@ -233,26 +233,26 @@ elif tab == "✏️ New Profile":
     st.caption("Fills your details and match instantly — not saved to dataset")
     df_now = load_dataset(DATA_PATH)
     with st.expander("👤 Personal details", expanded=True):
-        c1,c2,c3 = st.columns(3)
+        c1,c2 = st.columns(2)
         with c1:
             name=st.text_input("Name","Yash Sharma"); gender=st.selectbox("Gender",["Male","Female"])
             age=st.number_input("Age",18,60,25); city=st.selectbox("City",sorted(df_now['city'].unique()))
             state=st.selectbox("State",sorted(df_now['state'].unique()))
-        with c2:
-            religion=st.selectbox("Religion",sorted(df_now['religion'].unique()))
-            caste=st.text_input("Caste/Community",sorted(df_now['caste_community'].unique()))
-            edu=st.selectbox("Education",sorted(df_now['education_stream'].unique()))
-            profession=st.selectbox("Profession",sorted(df_now['profession'].unique()))
-            income=st.number_input("Annual income (₹)",100000,10000000,800000,step=50000)
-        with c3:
             skin=st.selectbox("Skin colour",["Fair","Wheatish","Brown","Dark"])
             height=st.number_input("Height (ft)",4.5,7.0,5.8,step=0.1)
             weight=st.number_input("Weight (kg)",40,120,69)
             sb=st.slider("Social battery",1,5,2); sp=st.slider("Spontaneity",1,5,4)
             txting=st.selectbox("Texting speed",sorted(df_now['texting_speed'].unique()))
+        with c2:
+            religion=st.selectbox("Religion",sorted(df_now['religion'].unique()))
+            caste=st.text_input("Caste/Community")
+            edu=st.selectbox("Education",sorted(df_now['education_stream'].unique()))
+            profession=st.selectbox("Profession",sorted(df_now['profession'].unique()))
+            income=st.number_input("Annual income (₹)",100000,10000000,800000,step=50000)
             humor=st.selectbox("Humor style",sorted(df_now['humor_style'].unique()))
             conflict=st.selectbox("Conflict style",sorted(df_now['conflict_style'].unique()))
             spiritual=st.selectbox("Spiritual",["Yes","No"])
+               
     with st.expander("🎯 Interests & tastes", expanded=True):
         interests=st.multiselect("Interests",["Gaming","Sci-Fi","Anime","Historical","Cricket","Fitness","Cooking","Travel","Photography","Music","Reading","Dancing","Painting","Gardening","Cycling","Yoga","Movies","Fashion","Technology","Astronomy"],default=["Gaming","Anime"])
         music=st.multiselect("Music genres",["Devotional","Romantic","Soft","Pop","Rock","Hip-Hop","Classical","Jazz","EDM","Folk","Bollywood","Indie","R&B","Rap","Country"],default=["Devotional","Romantic"])
@@ -288,26 +288,26 @@ elif tab == "➕ Add Profile":
     st.caption("Save a new profile to the dataset — model retrains automatically")
     df_now = load_dataset(DATA_PATH)
     with st.expander("👤 Personal details", expanded=True):
-        c1,c2,c3 = st.columns(3)
+        c1,c2 = st.columns(2)
         with c1:
-            name=st.text_input("Full name",""); gender=st.selectbox("Gender",["Male","Female"])
+            name=st.text_input("Name","Yash Sharma"); gender=st.selectbox("Gender",["Male","Female"])
             age=st.number_input("Age",18,60,25); city=st.selectbox("City",sorted(df_now['city'].unique()))
             state=st.selectbox("State",sorted(df_now['state'].unique()))
-        with c2:
-            religion=st.selectbox("Religion",sorted(df_now['religion'].unique()))
-            caste=st.selectbox("Caste/Community",sorted(df_now['caste_community'].unique()))
-            edu=st.selectbox("Education",sorted(df_now['education_stream'].unique()))
-            profession=st.selectbox("Profession",sorted(df_now['profession'].unique()))
-            income=st.number_input("Annual income (₹)",100000,10000000,800000,step=50000)
-        with c3:
             skin=st.selectbox("Skin colour",["Fair","Wheatish","Brown","Dark"])
             height=st.number_input("Height (ft)",4.5,7.0,5.8,step=0.1)
             weight=st.number_input("Weight (kg)",40,120,69)
             sb=st.slider("Social battery",1,5,2); sp=st.slider("Spontaneity",1,5,4)
             txting=st.selectbox("Texting speed",sorted(df_now['texting_speed'].unique()))
+        with c2:
+            religion=st.selectbox("Religion",sorted(df_now['religion'].unique()))
+            caste=st.text_input("Caste/Community")
+            edu=st.selectbox("Education",sorted(df_now['education_stream'].unique()))
+            profession=st.selectbox("Profession",sorted(df_now['profession'].unique()))
+            income=st.number_input("Annual income (₹)",100000,10000000,800000,step=50000)
             humor=st.selectbox("Humor style",sorted(df_now['humor_style'].unique()))
             conflict=st.selectbox("Conflict style",sorted(df_now['conflict_style'].unique()))
             spiritual=st.selectbox("Spiritual",["Yes","No"])
+
     with st.expander("🎯 Interests & tastes", expanded=True):
         interests=st.multiselect("Interests",["Gaming","Sci-Fi","Anime","Historical","Cricket","Fitness","Cooking","Travel","Photography","Music","Reading","Dancing","Painting","Gardening","Cycling","Yoga","Movies","Fashion","Technology","Astronomy"],default=["Gaming","Anime"])
         music=st.multiselect("Music genres",["Devotional","Romantic","Soft","Pop","Rock","Hip-Hop","Classical","Jazz","EDM","Folk","Bollywood","Indie","R&B","Rap","Country"],default=["Devotional","Romantic"])
