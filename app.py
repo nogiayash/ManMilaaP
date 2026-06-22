@@ -218,9 +218,9 @@ with st.sidebar:
     st.markdown("## 💘 Man MilaaP")
     st.caption("Personality-based matchmaking · cosine similarity")
     st.divider()
-    tab = st.radio("Navigate", ["🔍 Find by Name","✏️ New Profile","➕ Add Profile","📊 EDA Dashboard"], label_visibility="collapsed")
+    tab = st.radio("Navigate", ["🔍 Find by Name (Existing profile)","➕ Add Profile","📊 EDA Dashboard"], label_visibility="collapsed")
     st.divider()
-    if tab in ["🔍 Find by Name","✏️ New Profile"]:
+    if tab == "🔍 Find by Name (Existing profile)":
         st.markdown("**Match settings**")
         top_n   = st.slider("Number of matches", 1, 20, 5)
         min_sc  = st.slider("Min similarity %", 0, 80, 0, step=5)
@@ -247,7 +247,7 @@ with st.sidebar:
     st.caption(f"👨 {g2.get('Male',0)} Male · 👩 {g2.get('Female',0)} Female")
 
 # ══ TAB 1: Find by Name ══
-if tab == "🔍 Find by Name":
+if tab == "🔍 Find by Name (Existing profile)":
     st.markdown("<h1>💘 Man MilaaP</h1>", unsafe_allow_html=True)
     df_now = load_dataset(DATA_PATH)
     c1,c2 = st.columns([2,1])
@@ -281,62 +281,7 @@ if tab == "🔍 Find by Name":
         else:
             for rank,(_, row) in enumerate(matches.iterrows(),1): render_match(row.to_dict(), rank, target)
 
-# ══ TAB 2: New Profile ══
-elif tab == "✏️ New Profile":
-    st.markdown("<h1>✏️ Find My Matches</h1>", unsafe_allow_html=True)
-    st.caption("Fills your details and match instantly — not saved to dataset")
-    df_now = load_dataset(DATA_PATH)
-    with st.expander("👤 Personal details", expanded=True):
-        c1,c2 = st.columns(2)
-        with c1:
-            name=st.text_input("Name","Yash Sharma"); gender=st.selectbox("Gender",["Male","Female"])
-            age=st.number_input("Age",18,60,25); city=st.selectbox("City",sorted(df_now['city'].unique()))
-            state=st.selectbox("State",sorted(df_now['state'].unique()))
-            skin=st.selectbox("Skin colour",["Fair","Wheatish","Brown","Dark"])
-            height=st.number_input("Height (ft)",4.5,7.0,5.8,step=0.1)
-            weight=st.number_input("Weight (kg)",40,120,69)
-            sb=st.slider("Social battery",1,5,2); sp=st.slider("Spontaneity",1,5,4)
-            txting=st.selectbox("Texting speed",sorted(df_now['texting_speed'].unique()))
-        with c2:
-            religion=st.selectbox("Religion",sorted(df_now['religion'].unique()))
-            caste=st.text_input("Caste/Community").strip().title()
-            edu=st.selectbox("Education",sorted(df_now['education_stream'].unique()))
-            profession=st.selectbox("Profession",sorted(df_now['profession'].unique()))
-            income=st.number_input("Annual income (₹)",100000,10000000,800000,step=50000)
-            humor=st.selectbox("Humor style",sorted(df_now['humor_style'].unique()))
-            conflict=st.selectbox("Conflict style",sorted(df_now['conflict_style'].unique()))
-            spiritual=st.selectbox("Spiritual",["Yes","No"])
-               
-    with st.expander("🎯 Interests & tastes", expanded=True):
-        interests=st.multiselect("Interests",["Gaming","Sci-Fi","Anime","Historical","Cricket","Fitness","Cooking","Travel","Photography","Music","Reading","Dancing","Painting","Gardening","Cycling","Yoga","Movies","Fashion","Technology","Astronomy"],default=["Gaming","Anime"])
-        music=st.multiselect("Music genres",["Devotional","Romantic","Soft","Pop","Rock","Hip-Hop","Classical","Jazz","EDM","Folk","Bollywood","Indie","R&B","Rap","Country"],default=["Devotional","Romantic"])
-        movies=st.multiselect("Movie categories",["Action","Romance","Crime Thriller","Comedy","Horror","Sci-Fi","Drama","Documentary","Animation","Fantasy","Mystery","Historical","Biographical","Adventure","Superhero"],default=["Action","Romance"])
-    if st.button("💘 Find My Matches", type="primary", use_container_width=True):
-        if not interests or not music or not movies: st.warning("Select at least one interest, music genre, and movie category.")
-        else:
-            profile = dict(name=name,gender=gender,age=age,city=city,state=state,religion=religion,
-                           caste_community=caste,education_stream=edu,profession=profession,
-                           annual_income_inr=int(income),skin_colour=skin,height_ft=float(height),
-                           weight_kg=int(weight),interests="|".join(interests),social_battery=sb,
-                           texting_speed=txting,humor_style=humor,spontaneity_score=sp,
-                           conflict_style=conflict,spiritual=spiritual,
-                           music_genres="|".join(music),movie_categories="|".join(movies))
-            with st.spinner("Finding your vibe matches…"):
-                matches = recommender.recommend_new(profile, top_n, opp, min_sc/100, active_f or None)
-            render_profile(profile)
-            vec = recommender.preprocessor.transform_single(profile, recommender.preprocessor.feature_columns)
-            all_sc = recommender.engine.score_new_profile(vec.values, recommender.feature_df, recommender.raw_df["id"])
-            opp_g  = "Female" if gender=="Male" else "Male"
-            opp_sc = all_sc[all_sc.index.isin(recommender.raw_df[recommender.raw_df["gender"]==opp_g]["id"])]
-            st.markdown('<div class="section-title">Similarity Score Distribution</div>', unsafe_allow_html=True)
-            st.plotly_chart(score_chart(opp_sc, matches if not matches.empty else None), use_container_width=True)
-            st.caption(f"Median: **{opp_sc.median():.3f}** · Best: **{opp_sc.max():.3f}** · {len(opp_sc)} candidates")
-            st.markdown(f'<div class="section-title">Top {len(matches) if not matches.empty else 0} Matches</div>', unsafe_allow_html=True)
-            if matches.empty: st.warning("No matches found. Adjust filters or lower minimum similarity.")
-            else:
-                for rank,(_, row) in enumerate(matches.iterrows(),1): render_match(row.to_dict(), rank, profile)
-
-# ══ TAB 3: Add Profile ══
+# ══ TAB 2: Add Profile ══
 elif tab == "➕ Add Profile":
     st.markdown("<h1>➕ Add New Profile</h1>", unsafe_allow_html=True)
     st.caption("Save a new profile to the dataset — model retrains automatically")
@@ -409,9 +354,9 @@ elif tab == "➕ Add Profile":
                 new_count = recommender.retrain(DATA_PATH)
                 st.cache_resource.clear()
             st.markdown(f'<div class="success-banner">✅ <strong>{name}</strong> saved as User ID <strong>#{new_id}</strong>! Dataset now has <strong>{new_count} profiles</strong>. Model retrained.</div>', unsafe_allow_html=True)
-            st.info(f"Go to '🔍 Find by Name' and select **{name}** to find matches for this profile.")
+            st.info(f"Go to '🔍 Find by Name (Existing profile)' and select **{name}** to find matches for this profile.")
 
-# ══ TAB 4: EDA ══
+# ══ TAB 3: EDA ══
 else:
     df_now = load_dataset(DATA_PATH)
     st.markdown("<h1>📊 Dataset Insights</h1>", unsafe_allow_html=True)
